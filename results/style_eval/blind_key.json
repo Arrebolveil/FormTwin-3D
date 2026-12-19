@@ -1,0 +1,1361 @@
+{
+  "seed": 20260417,
+  "item_count": 56,
+  "pair_count": 43,
+  "items": {
+    "item_d86bc334e3": {
+      "product_id": "ood01_baroque_vase",
+      "pipeline_id": "OOD",
+      "suite": "ood_3",
+      "raw_prompt": "ornate baroque carved cobalt-and-gold relief porcelain amphora vase",
+      "run_dir": "docs/assets/ood01_baroque_vase/OOD",
+      "local_metrics": {
+        "border_whiteness": 0.7501,
+        "border_uniformity": 0.5756,
+        "studio_bg_purity": 0.6803,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 35882,
+        "chromatic_fraction": 0.9266,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": 1.0
+      }
+    },
+    "item_46f922301e": {
+      "product_id": "ood02_coral_chair",
+      "pipeline_id": "OOD",
+      "suite": "ood_3",
+      "raw_prompt": "organic biomimetic branching sea-coral lounge chair",
+      "run_dir": "docs/assets/ood02_coral_chair/OOD",
+      "local_metrics": {
+        "border_whiteness": 0.7944,
+        "border_uniformity": 0.7609,
+        "studio_bg_purity": 0.781,
+        "footprint_expansion_ratio": 1.0398,
+        "slab_free_score": 0.9618,
+        "unique_fg_rgb": 28383,
+        "chromatic_fraction": 1.0,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": 1.0
+      }
+    },
+    "item_0ed9af63c1": {
+      "product_id": "ood03_astrolabe",
+      "pipeline_id": "OOD",
+      "suite": "ood_3",
+      "raw_prompt": "intricate antique steampunk engraved brass celestial astrolabe",
+      "run_dir": "docs/assets/ood03_astrolabe/OOD",
+      "local_metrics": {
+        "border_whiteness": 0.4026,
+        "border_uniformity": 0.4598,
+        "studio_bg_purity": 0.4255,
+        "footprint_expansion_ratio": 1.0001,
+        "slab_free_score": 0.9999,
+        "unique_fg_rgb": 9165,
+        "chromatic_fraction": 1.0,
+        "color_richness_score": 0.9905,
+        "uv_preview_color_richness": 1.0
+      }
+    },
+    "item_d1c848456b": {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist wooden Bluetooth speaker",
+      "run_dir": "docs/assets/p01_speaker/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5477,
+        "border_uniformity": 0.5887,
+        "studio_bg_purity": 0.5641,
+        "footprint_expansion_ratio": 1.1068,
+        "slab_free_score": 0.9035,
+        "unique_fg_rgb": 8825,
+        "chromatic_fraction": 0.981,
+        "color_richness_score": 0.9864,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_2f7c63d09b": {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist wooden Bluetooth speaker",
+      "run_dir": "docs/assets/p01_speaker/P1",
+      "local_metrics": {
+        "border_whiteness": 0.6449,
+        "border_uniformity": 0.6004,
+        "studio_bg_purity": 0.6271,
+        "footprint_expansion_ratio": 1.0776,
+        "slab_free_score": 0.928,
+        "unique_fg_rgb": 10904,
+        "chromatic_fraction": 1.0,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_f83647e5e3": {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist wooden Bluetooth speaker",
+      "run_dir": "docs/assets/p01_speaker/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8127,
+        "border_uniformity": 0.7729,
+        "studio_bg_purity": 0.7967,
+        "footprint_expansion_ratio": 10.3069,
+        "slab_free_score": 0.097,
+        "unique_fg_rgb": 4045,
+        "chromatic_fraction": 0.7004,
+        "color_richness_score": 0.9017,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_2c66c63f38": {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist wooden Bluetooth speaker",
+      "run_dir": "docs/assets/p01_speaker/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8127,
+        "border_uniformity": 0.7729,
+        "studio_bg_purity": 0.7967,
+        "footprint_expansion_ratio": 10.3069,
+        "slab_free_score": 0.097,
+        "unique_fg_rgb": 4045,
+        "chromatic_fraction": 0.7004,
+        "color_richness_score": 0.9017,
+        "uv_preview_color_richness": 0.9941
+      }
+    },
+    "item_41bdf21cd1": {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "articulated matte metal desk lamp",
+      "run_dir": "docs/assets/p02_lamp/P0",
+      "local_metrics": {
+        "border_whiteness": 0.6188,
+        "border_uniformity": 0.4643,
+        "studio_bg_purity": 0.557,
+        "footprint_expansion_ratio": 6.9024,
+        "slab_free_score": 0.1449,
+        "unique_fg_rgb": 7021,
+        "chromatic_fraction": 0.4552,
+        "color_richness_score": 0.9616,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_70775739b9": {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "articulated matte metal desk lamp",
+      "run_dir": "docs/assets/p02_lamp/P1",
+      "local_metrics": {
+        "border_whiteness": 0.7598,
+        "border_uniformity": 0.7335,
+        "studio_bg_purity": 0.7493,
+        "footprint_expansion_ratio": 8.036,
+        "slab_free_score": 0.1244,
+        "unique_fg_rgb": 9214,
+        "chromatic_fraction": 1.0,
+        "color_richness_score": 0.9911,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_b53ebde65b": {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "articulated matte metal desk lamp",
+      "run_dir": "docs/assets/p02_lamp/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8046,
+        "border_uniformity": 0.72,
+        "studio_bg_purity": 0.7708,
+        "footprint_expansion_ratio": 1.2783,
+        "slab_free_score": 0.7823,
+        "unique_fg_rgb": 3758,
+        "chromatic_fraction": 0.8554,
+        "color_richness_score": 0.8937,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_3d94e34702": {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "articulated matte metal desk lamp",
+      "run_dir": "docs/assets/p02_lamp/P3",
+      "local_metrics": {
+        "border_whiteness": 0.5885,
+        "border_uniformity": 0.1141,
+        "studio_bg_purity": 0.3987,
+        "footprint_expansion_ratio": 1.8876,
+        "slab_free_score": 0.5298,
+        "unique_fg_rgb": 11705,
+        "chromatic_fraction": 0.33,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": 1.0
+      }
+    },
+    "item_bde3b8bb47": {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "compact retro stainless steel espresso machine",
+      "run_dir": "docs/assets/p03_espresso/P0",
+      "local_metrics": {
+        "border_whiteness": 0.6614,
+        "border_uniformity": 0.1056,
+        "studio_bg_purity": 0.439,
+        "footprint_expansion_ratio": 2.6937,
+        "slab_free_score": 0.3712,
+        "unique_fg_rgb": 9139,
+        "chromatic_fraction": 0.1903,
+        "color_richness_score": 0.9902,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_abfd99b42f": {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "compact retro stainless steel espresso machine",
+      "run_dir": "docs/assets/p03_espresso/P1",
+      "local_metrics": {
+        "border_whiteness": 0.8236,
+        "border_uniformity": 0.7864,
+        "studio_bg_purity": 0.8087,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 4445,
+        "chromatic_fraction": 0.0906,
+        "color_richness_score": 0.912,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_1ef682e696": {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "compact retro stainless steel espresso machine",
+      "run_dir": "docs/assets/p03_espresso/P2",
+      "local_metrics": {
+        "border_whiteness": 0.9375,
+        "border_uniformity": 0.8514,
+        "studio_bg_purity": 0.9031,
+        "footprint_expansion_ratio": 3.6101,
+        "slab_free_score": 0.277,
+        "unique_fg_rgb": 3694,
+        "chromatic_fraction": 0.2821,
+        "color_richness_score": 0.8919,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_0733bb9304": {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "compact retro stainless steel espresso machine",
+      "run_dir": "docs/assets/p03_espresso/P3",
+      "local_metrics": {
+        "border_whiteness": 0.9375,
+        "border_uniformity": 0.8514,
+        "studio_bg_purity": 0.9031,
+        "footprint_expansion_ratio": 3.6101,
+        "slab_free_score": 0.277,
+        "unique_fg_rgb": 56,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.437,
+        "uv_preview_color_richness": 0.9651
+      }
+    },
+    "item_2f70c13061": {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic over-ear aluminum headphones",
+      "run_dir": "docs/assets/p04_headphones/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5803,
+        "border_uniformity": 0.3866,
+        "studio_bg_purity": 0.5028,
+        "footprint_expansion_ratio": 1.1852,
+        "slab_free_score": 0.8437,
+        "unique_fg_rgb": 870,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.7349,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_a83c8209b3": {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic over-ear aluminum headphones",
+      "run_dir": "docs/assets/p04_headphones/P1",
+      "local_metrics": {
+        "border_whiteness": 0.7352,
+        "border_uniformity": 0.7767,
+        "studio_bg_purity": 0.7518,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 2179,
+        "chromatic_fraction": 0.038,
+        "color_richness_score": 0.8346,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_3b8bae1404": {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic over-ear aluminum headphones",
+      "run_dir": "docs/assets/p04_headphones/P2",
+      "local_metrics": {
+        "border_whiteness": 0.9132,
+        "border_uniformity": 0.862,
+        "studio_bg_purity": 0.8927,
+        "footprint_expansion_ratio": 3.1444,
+        "slab_free_score": 0.318,
+        "unique_fg_rgb": 1797,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.8136,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_3fa0c240e5": {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic over-ear aluminum headphones",
+      "run_dir": "docs/assets/p04_headphones/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8997,
+        "border_uniformity": 0.8214,
+        "studio_bg_purity": 0.8684,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 5108,
+        "chromatic_fraction": 0.356,
+        "color_richness_score": 0.9271,
+        "uv_preview_color_richness": 0.9968
+      }
+    },
+    "item_5db7e3be18": {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "cylindrical smart tabletop air purifier",
+      "run_dir": "docs/assets/p05_purifier/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5797,
+        "border_uniformity": 0.1574,
+        "studio_bg_purity": 0.4108,
+        "footprint_expansion_ratio": 8.8362,
+        "slab_free_score": 0.1132,
+        "unique_fg_rgb": 13711,
+        "chromatic_fraction": 0.6749,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_5cd79c1ca0": {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "cylindrical smart tabletop air purifier",
+      "run_dir": "docs/assets/p05_purifier/P1",
+      "local_metrics": {
+        "border_whiteness": 0.817,
+        "border_uniformity": 0.8329,
+        "studio_bg_purity": 0.8234,
+        "footprint_expansion_ratio": 1.1389,
+        "slab_free_score": 0.8781,
+        "unique_fg_rgb": 7107,
+        "chromatic_fraction": 0.9346,
+        "color_richness_score": 0.9629,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_92a513c523": {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "cylindrical smart tabletop air purifier",
+      "run_dir": "docs/assets/p05_purifier/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8459,
+        "border_uniformity": 0.7958,
+        "studio_bg_purity": 0.8259,
+        "footprint_expansion_ratio": 14.7276,
+        "slab_free_score": 0.0679,
+        "unique_fg_rgb": 1082,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.7586,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_4dd77166ff": {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "cylindrical smart tabletop air purifier",
+      "run_dir": "docs/assets/p05_purifier/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8022,
+        "border_uniformity": 0.7964,
+        "studio_bg_purity": 0.7999,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 56,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.437,
+        "uv_preview_color_richness": 0.7773
+      }
+    },
+    "item_417b4843ed": {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+      "run_dir": "docs/assets/p06_kettle/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5332,
+        "border_uniformity": 0.3933,
+        "studio_bg_purity": 0.4772,
+        "footprint_expansion_ratio": 5.9921,
+        "slab_free_score": 0.1669,
+        "unique_fg_rgb": 10143,
+        "chromatic_fraction": 0.8526,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_c59c24e3b5": {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+      "run_dir": "docs/assets/p06_kettle/P1",
+      "local_metrics": {
+        "border_whiteness": 0.7673,
+        "border_uniformity": 0.568,
+        "studio_bg_purity": 0.6876,
+        "footprint_expansion_ratio": 1.03,
+        "slab_free_score": 0.9709,
+        "unique_fg_rgb": 9562,
+        "chromatic_fraction": 0.9383,
+        "color_richness_score": 0.9951,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_8455c17833": {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+      "run_dir": "docs/assets/p06_kettle/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8744,
+        "border_uniformity": 0.8212,
+        "studio_bg_purity": 0.8531,
+        "footprint_expansion_ratio": 1.4059,
+        "slab_free_score": 0.7113,
+        "unique_fg_rgb": 9459,
+        "chromatic_fraction": 0.3127,
+        "color_richness_score": 0.994,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_49f922e232": {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+      "run_dir": "docs/assets/p06_kettle/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8551,
+        "border_uniformity": 0.9094,
+        "studio_bg_purity": 0.8768,
+        "footprint_expansion_ratio": 1.0681,
+        "slab_free_score": 0.9363,
+        "unique_fg_rgb": 6742,
+        "chromatic_fraction": 0.2508,
+        "color_richness_score": 0.9572,
+        "uv_preview_color_richness": 1.0
+      }
+    },
+    "item_15d56bb3bc": {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "tactile mechanical rotary knob macro keypad",
+      "run_dir": "docs/assets/p07_macropad/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5358,
+        "border_uniformity": 0.1463,
+        "studio_bg_purity": 0.38,
+        "footprint_expansion_ratio": 1.0091,
+        "slab_free_score": 0.9909,
+        "unique_fg_rgb": 3585,
+        "chromatic_fraction": 0.0163,
+        "color_richness_score": 0.8886,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_a82f8bce37": {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "tactile mechanical rotary knob macro keypad",
+      "run_dir": "docs/assets/p07_macropad/P1",
+      "local_metrics": {
+        "border_whiteness": 0.7421,
+        "border_uniformity": 0.825,
+        "studio_bg_purity": 0.7753,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 14088,
+        "chromatic_fraction": 0.805,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_984509067b": {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "tactile mechanical rotary knob macro keypad",
+      "run_dir": "docs/assets/p07_macropad/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8016,
+        "border_uniformity": 0.8661,
+        "studio_bg_purity": 0.8274,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1532,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.7963,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_cad78a338b": {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "tactile mechanical rotary knob macro keypad",
+      "run_dir": "docs/assets/p07_macropad/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8875,
+        "border_uniformity": 0.825,
+        "studio_bg_purity": 0.8625,
+        "footprint_expansion_ratio": 7.055,
+        "slab_free_score": 0.1417,
+        "unique_fg_rgb": 2425,
+        "chromatic_fraction": 0.0051,
+        "color_richness_score": 0.8462,
+        "uv_preview_color_richness": 0.9283
+      }
+    },
+    "item_ae33350bf2": {
+      "product_id": "p08_camera",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist anodized aluminum instant camera",
+      "run_dir": "docs/assets/p08_camera/P0",
+      "local_metrics": {
+        "border_whiteness": 0.6577,
+        "border_uniformity": 0.7791,
+        "studio_bg_purity": 0.7062,
+        "footprint_expansion_ratio": 1.9248,
+        "slab_free_score": 0.5195,
+        "unique_fg_rgb": 19746,
+        "chromatic_fraction": 0.9084,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_e55406e4c5": {
+      "product_id": "p08_camera",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist anodized aluminum instant camera",
+      "run_dir": "docs/assets/p08_camera/P1",
+      "local_metrics": {
+        "border_whiteness": 0.8039,
+        "border_uniformity": 0.8362,
+        "studio_bg_purity": 0.8168,
+        "footprint_expansion_ratio": 1.3839,
+        "slab_free_score": 0.7226,
+        "unique_fg_rgb": 7360,
+        "chromatic_fraction": 0.9513,
+        "color_richness_score": 0.9667,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_7c146f5268": {
+      "product_id": "p08_camera",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist anodized aluminum instant camera",
+      "run_dir": "docs/assets/p08_camera/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8426,
+        "border_uniformity": 0.8294,
+        "studio_bg_purity": 0.8373,
+        "footprint_expansion_ratio": 1.0996,
+        "slab_free_score": 0.9094,
+        "unique_fg_rgb": 3116,
+        "chromatic_fraction": 0.0055,
+        "color_richness_score": 0.8734,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_f2fd2dea92": {
+      "product_id": "p08_camera",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist anodized aluminum instant camera",
+      "run_dir": "docs/assets/p08_camera/P3",
+      "local_metrics": {
+        "border_whiteness": 0.7769,
+        "border_uniformity": 0.9234,
+        "studio_bg_purity": 0.8355,
+        "footprint_expansion_ratio": 1.0266,
+        "slab_free_score": 0.9741,
+        "unique_fg_rgb": 56,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.437,
+        "uv_preview_color_richness": 0.9427
+      }
+    },
+    "item_9fbc246937": {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "modular transparent-window magnetic power bank",
+      "run_dir": "docs/assets/p09_powerbank/P0",
+      "local_metrics": {
+        "border_whiteness": 0.6762,
+        "border_uniformity": 0.6644,
+        "studio_bg_purity": 0.6715,
+        "footprint_expansion_ratio": 1.0002,
+        "slab_free_score": 0.9998,
+        "unique_fg_rgb": 8961,
+        "chromatic_fraction": 0.2178,
+        "color_richness_score": 0.9881,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_d02ac3821a": {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "modular transparent-window magnetic power bank",
+      "run_dir": "docs/assets/p09_powerbank/P1",
+      "local_metrics": {
+        "border_whiteness": 0.7763,
+        "border_uniformity": 0.8428,
+        "studio_bg_purity": 0.8029,
+        "footprint_expansion_ratio": 1.001,
+        "slab_free_score": 0.999,
+        "unique_fg_rgb": 2189,
+        "chromatic_fraction": 0.0023,
+        "color_richness_score": 0.8351,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_35a88a378f": {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "modular transparent-window magnetic power bank",
+      "run_dir": "docs/assets/p09_powerbank/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8387,
+        "border_uniformity": 0.9824,
+        "studio_bg_purity": 0.8962,
+        "footprint_expansion_ratio": 12.4428,
+        "slab_free_score": 0.0804,
+        "unique_fg_rgb": 3011,
+        "chromatic_fraction": 0.0897,
+        "color_richness_score": 0.8697,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_14513033df": {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "modular transparent-window magnetic power bank",
+      "run_dir": "docs/assets/p09_powerbank/P3",
+      "local_metrics": {
+        "border_whiteness": 0.8387,
+        "border_uniformity": 0.9824,
+        "studio_bg_purity": 0.8962,
+        "footprint_expansion_ratio": 12.4428,
+        "slab_free_score": 0.0804,
+        "unique_fg_rgb": 3005,
+        "chromatic_fraction": 0.0897,
+        "color_richness_score": 0.8695,
+        "uv_preview_color_richness": 0.9421
+      }
+    },
+    "item_82e60f3c33": {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P0",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+      "run_dir": "docs/assets/p10_ergo_opener/P0",
+      "local_metrics": {
+        "border_whiteness": 0.5835,
+        "border_uniformity": 0.1809,
+        "studio_bg_purity": 0.4224,
+        "footprint_expansion_ratio": 1.2358,
+        "slab_free_score": 0.8092,
+        "unique_fg_rgb": 19189,
+        "chromatic_fraction": 0.9596,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_d9006da14f": {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P1",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+      "run_dir": "docs/assets/p10_ergo_opener/P1",
+      "local_metrics": {
+        "border_whiteness": 0.758,
+        "border_uniformity": 0.8374,
+        "studio_bg_purity": 0.7898,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 7971,
+        "chromatic_fraction": 0.7101,
+        "color_richness_score": 0.9754,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_09d895da3b": {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P2",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+      "run_dir": "docs/assets/p10_ergo_opener/P2",
+      "local_metrics": {
+        "border_whiteness": 0.8558,
+        "border_uniformity": 0.8758,
+        "studio_bg_purity": 0.8638,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 2515,
+        "chromatic_fraction": 0.9654,
+        "color_richness_score": 0.8501,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_4fb1cea0f8": {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P3",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+      "run_dir": "docs/assets/p10_ergo_opener/P3",
+      "local_metrics": {
+        "border_whiteness": 0.7186,
+        "border_uniformity": 0.8769,
+        "studio_bg_purity": 0.782,
+        "footprint_expansion_ratio": 1.0437,
+        "slab_free_score": 0.9582,
+        "unique_fg_rgb": 1270,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.776,
+        "uv_preview_color_richness": 0.8311
+      }
+    },
+    "item_bc41b8ba35": {
+      "product_id": "ood01_baroque_vase",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "suite": "ood_3",
+      "raw_prompt": "ornate baroque carved cobalt-and-gold relief porcelain amphora vase",
+      "run_dir": "docs/assets/ood01_baroque_vase/OOD_ADAPTIVE",
+      "local_metrics": {
+        "border_whiteness": 0.7421,
+        "border_uniformity": 0.5609,
+        "studio_bg_purity": 0.6696,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 45520,
+        "chromatic_fraction": 0.9222,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_3be3630e7c": {
+      "product_id": "ood02_coral_chair",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "suite": "ood_3",
+      "raw_prompt": "organic biomimetic branching sea-coral lounge chair",
+      "run_dir": "docs/assets/ood02_coral_chair/OOD_ADAPTIVE",
+      "local_metrics": {
+        "border_whiteness": 0.6749,
+        "border_uniformity": 0.5545,
+        "studio_bg_purity": 0.6268,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 22078,
+        "chromatic_fraction": 0.8545,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_0cc4068444": {
+      "product_id": "ood03_astrolabe",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "suite": "ood_3",
+      "raw_prompt": "intricate antique steampunk engraved brass celestial astrolabe",
+      "run_dir": "docs/assets/ood03_astrolabe/OOD_ADAPTIVE",
+      "local_metrics": {
+        "border_whiteness": 0.6874,
+        "border_uniformity": 0.6371,
+        "studio_bg_purity": 0.6673,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 13552,
+        "chromatic_fraction": 1.0,
+        "color_richness_score": 1.0,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_36672c8deb": {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist wooden Bluetooth speaker",
+      "run_dir": "docs/assets/p01_speaker/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.7826,
+        "border_uniformity": 0.7732,
+        "studio_bg_purity": 0.7788,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 9089,
+        "chromatic_fraction": 0.9998,
+        "color_richness_score": 0.9896,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_12a696a286": {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "articulated matte metal desk lamp",
+      "run_dir": "docs/assets/p02_lamp/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.7585,
+        "border_uniformity": 0.7148,
+        "studio_bg_purity": 0.741,
+        "footprint_expansion_ratio": 1.3126,
+        "slab_free_score": 0.7619,
+        "unique_fg_rgb": 2972,
+        "chromatic_fraction": 0.6467,
+        "color_richness_score": 0.8683,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_499cd6a5dc": {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "compact retro stainless steel espresso machine",
+      "run_dir": "docs/assets/p03_espresso/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8865,
+        "border_uniformity": 0.9135,
+        "studio_bg_purity": 0.8973,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1976,
+        "chromatic_fraction": 0.003,
+        "color_richness_score": 0.8239,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_26f981371f": {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic over-ear aluminum headphones",
+      "run_dir": "docs/assets/p04_headphones/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8462,
+        "border_uniformity": 0.7502,
+        "studio_bg_purity": 0.8078,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1954,
+        "chromatic_fraction": 0.0046,
+        "color_richness_score": 0.8227,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_beb2d5bfcb": {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "cylindrical smart tabletop air purifier",
+      "run_dir": "docs/assets/p05_purifier/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8469,
+        "border_uniformity": 0.8169,
+        "studio_bg_purity": 0.8349,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 2532,
+        "chromatic_fraction": 0.0002,
+        "color_richness_score": 0.8509,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_d3a5331ee3": {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+      "run_dir": "docs/assets/p06_kettle/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.7605,
+        "border_uniformity": 0.713,
+        "studio_bg_purity": 0.7415,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1759,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.8113,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_fb3702b206": {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "tactile mechanical rotary knob macro keypad",
+      "run_dir": "docs/assets/p07_macropad/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8288,
+        "border_uniformity": 0.6621,
+        "studio_bg_purity": 0.7622,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1188,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.7687,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_368ea1239f": {
+      "product_id": "p08_camera",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "minimalist anodized aluminum instant camera",
+      "run_dir": "docs/assets/p08_camera/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8238,
+        "border_uniformity": 0.7916,
+        "studio_bg_purity": 0.8109,
+        "footprint_expansion_ratio": 1.0041,
+        "slab_free_score": 0.9959,
+        "unique_fg_rgb": 2612,
+        "chromatic_fraction": 0.004,
+        "color_richness_score": 0.8542,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_82506b0920": {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "modular transparent-window magnetic power bank",
+      "run_dir": "docs/assets/p09_powerbank/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8539,
+        "border_uniformity": 0.9395,
+        "studio_bg_purity": 0.8881,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 5526,
+        "chromatic_fraction": 0.0669,
+        "color_richness_score": 0.9356,
+        "uv_preview_color_richness": null
+      }
+    },
+    "item_5136b3e9f1": {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P3_PLUS",
+      "suite": "industrial_10",
+      "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+      "run_dir": "docs/assets/p10_ergo_opener/P3_PLUS",
+      "local_metrics": {
+        "border_whiteness": 0.8068,
+        "border_uniformity": 0.8001,
+        "studio_bg_purity": 0.8041,
+        "footprint_expansion_ratio": 1.0,
+        "slab_free_score": 1.0,
+        "unique_fg_rgb": 1026,
+        "chromatic_fraction": 0.0,
+        "color_richness_score": 0.7528,
+        "uv_preview_color_richness": null
+      }
+    }
+  },
+  "pairs": {
+    "pair_63ff0ab77b": {
+      "product_id": "p01_speaker",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_ff8d9a47f2": {
+      "product_id": "p02_lamp",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_a92909c5ba": {
+      "product_id": "p03_espresso",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_0718245427": {
+      "product_id": "p04_headphones",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_1f28b1d08e": {
+      "product_id": "p05_purifier",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P0"
+    },
+    "pair_4b284f281c": {
+      "product_id": "p06_kettle",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_0fdf464e19": {
+      "product_id": "p07_macropad",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P0"
+    },
+    "pair_e33407c098": {
+      "product_id": "p08_camera",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P0"
+    },
+    "pair_dfa053ef65": {
+      "product_id": "p09_powerbank",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P0"
+    },
+    "pair_4fa83c61f6": {
+      "product_id": "p10_ergo_opener",
+      "comparison": "P2_vs_P0",
+      "target_pipe": "P2",
+      "baseline_pipe": "P0",
+      "ab_left_pipe": "P0",
+      "ab_right_pipe": "P2"
+    },
+    "pair_9612aa56d1": {
+      "product_id": "p01_speaker",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_fc15fefeff": {
+      "product_id": "p02_lamp",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_331b5e8777": {
+      "product_id": "p03_espresso",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_a26094104c": {
+      "product_id": "p04_headphones",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_e2a5013822": {
+      "product_id": "p05_purifier",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_27f88da49a": {
+      "product_id": "p06_kettle",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_79a0b2555f": {
+      "product_id": "p07_macropad",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_c9df85f01c": {
+      "product_id": "p08_camera",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P1",
+      "ab_right_pipe": "P2"
+    },
+    "pair_0d32a92309": {
+      "product_id": "p09_powerbank",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P1",
+      "ab_right_pipe": "P2"
+    },
+    "pair_42f353e8f1": {
+      "product_id": "p10_ergo_opener",
+      "comparison": "P2_vs_P1",
+      "target_pipe": "P2",
+      "baseline_pipe": "P1",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P1"
+    },
+    "pair_f6870ab8a6": {
+      "product_id": "p01_speaker",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_8121c31484": {
+      "product_id": "p02_lamp",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_d8aab11de1": {
+      "product_id": "p03_espresso",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_ed4ba4f91d": {
+      "product_id": "p04_headphones",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_169b222861": {
+      "product_id": "p05_purifier",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_af03963301": {
+      "product_id": "p06_kettle",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P2"
+    },
+    "pair_ee4f15a4a2": {
+      "product_id": "p07_macropad",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_9f2b646f18": {
+      "product_id": "p08_camera",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_e1bb513863": {
+      "product_id": "p09_powerbank",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P2",
+      "ab_right_pipe": "P3"
+    },
+    "pair_6def2baa1b": {
+      "product_id": "p10_ergo_opener",
+      "comparison": "P3_vs_P2",
+      "target_pipe": "P3",
+      "baseline_pipe": "P2",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P2"
+    },
+    "pair_2d3aea9bd8": {
+      "product_id": "p01_speaker",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3_PLUS",
+      "ab_right_pipe": "P3"
+    },
+    "pair_9e6f594002": {
+      "product_id": "p02_lamp",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3_PLUS",
+      "ab_right_pipe": "P3"
+    },
+    "pair_b66780d3b6": {
+      "product_id": "p03_espresso",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P3_PLUS"
+    },
+    "pair_f5ccb25d2e": {
+      "product_id": "p04_headphones",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3_PLUS",
+      "ab_right_pipe": "P3"
+    },
+    "pair_dcd48c81b2": {
+      "product_id": "p05_purifier",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3_PLUS",
+      "ab_right_pipe": "P3"
+    },
+    "pair_5ab5b32083": {
+      "product_id": "p06_kettle",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3_PLUS",
+      "ab_right_pipe": "P3"
+    },
+    "pair_748bda1857": {
+      "product_id": "p07_macropad",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P3_PLUS"
+    },
+    "pair_9b8b7e40fc": {
+      "product_id": "p08_camera",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P3_PLUS"
+    },
+    "pair_3ca5dce6ad": {
+      "product_id": "p09_powerbank",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P3_PLUS"
+    },
+    "pair_39af4658f4": {
+      "product_id": "p10_ergo_opener",
+      "comparison": "P3_PLUS_vs_P3",
+      "target_pipe": "P3_PLUS",
+      "baseline_pipe": "P3",
+      "ab_left_pipe": "P3",
+      "ab_right_pipe": "P3_PLUS"
+    },
+    "pair_b4ff90158c": {
+      "product_id": "ood01_baroque_vase",
+      "comparison": "OOD_ADAPTIVE_vs_OOD",
+      "target_pipe": "OOD_ADAPTIVE",
+      "baseline_pipe": "OOD",
+      "ab_left_pipe": "OOD_ADAPTIVE",
+      "ab_right_pipe": "OOD"
+    },
+    "pair_194e3f57b6": {
+      "product_id": "ood02_coral_chair",
+      "comparison": "OOD_ADAPTIVE_vs_OOD",
+      "target_pipe": "OOD_ADAPTIVE",
+      "baseline_pipe": "OOD",
+      "ab_left_pipe": "OOD_ADAPTIVE",
+      "ab_right_pipe": "OOD"
+    },
+    "pair_8d9a16d3db": {
+      "product_id": "ood03_astrolabe",
+      "comparison": "OOD_ADAPTIVE_vs_OOD",
+      "target_pipe": "OOD_ADAPTIVE",
+      "baseline_pipe": "OOD",
+      "ab_left_pipe": "OOD_ADAPTIVE",
+      "ab_right_pipe": "OOD"
+    }
+  }
+}

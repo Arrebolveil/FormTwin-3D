@@ -1,0 +1,40 @@
+# Normalize only known text formats. Other paths retain their original bytes.
+* -text
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.env.example text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.toml text eol=lf
+
+# Geometry, media, weights and Office documents are byte-for-byte assets.
+*.glb binary
+*.stl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.mp4 binary
+*.safetensors binary
+*.onnx binary
+*.pdf binary
+*.docx binary
+*.doc binary
+*.zip binary
+*.bin binary
+*.ckpt binary
+*.pt binary
+*.pth binary

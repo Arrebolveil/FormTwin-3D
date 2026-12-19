@@ -1,0 +1,22 @@
+# Local orchestration, geometry audit, UI & plotting dependencies
+pydantic>=2.7.0
+jsonschema>=4.22.0
+python-dotenv>=1.0.1
+numpy>=1.26.0
+pillow>=10.3.0
+trimesh>=4.4.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+pandas>=2.2.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.1
+gradio>=5.0.0
+pytest>=8.2.0
+requests>=2.32.0
+# Optional headless mesh rendering & repair
+# pymeshlab>=2023.12
+# pyrender>=0.1.45
+# Optional cloud API clients (only imported when keys are provided)
+# openai>=1.50.0
+# google-genai>=1.0.0

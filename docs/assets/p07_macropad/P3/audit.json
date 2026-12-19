@@ -1,0 +1,52 @@
+{
+  "product_id": "p07_macropad",
+  "pipeline_id": "P3",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19997,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 10,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 7,
+    "volume": 0.432734212912733,
+    "bbox_extents": [
+      1.9948999881744385,
+      1.994700014591217,
+      0.9099310040473938
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.0,
+    "front_fidelity": 4.5,
+    "back_consistency": 3.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks depth compared to the front and side panels. The back does not maintain the same level of detail as the front, indicating a potential issue with the rear hemisphere."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2125929268005795,
+    "multiview_mean": 0.15169957773620377,
+    "front_back_consistency": 0.9256670298325823
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to improve the back hemisphere's fidelity.",
+    "Consider using a more robust back enclosure design to ensure proper depth and detail."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 377.72745477100034,
+  "latency_2d_sec": 25.94446840800083,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

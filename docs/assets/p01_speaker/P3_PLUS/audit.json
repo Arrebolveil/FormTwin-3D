@@ -1,0 +1,62 @@
+{
+  "product_id": "p01_speaker",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19980,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 52,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 35,
+    "volume": 2.4259900670379775,
+    "bbox_extents": [
+      1.2951599955558777,
+      1.2961159944534302,
+      1.99583899974823
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp geometry with proper proportions and material assignment. The back view maintains a clean, coherent shape without any flattening or collapse. The left and right views exhibit good structural plausibility, and the top and bottom views have clean symmetry and a stable base."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.28808213810006944,
+    "multiview_mean": 0.1347588907083732,
+    "front_back_consistency": 0.9652739254787986
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "restored_uv",
+  "render_visual_kind": "texture",
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.35205745697021484,
+  "source_foreground_fraction": 0.3958930969238281,
+  "components_dropped": 0,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 5.767344991000073,
+  "latency_3d_sec": 359.4326403980001,
+  "latency_2d_sec": 25.97029161699993,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "10000a34401c271e9db9e51a73effd7e9f517d58a7566b9ecfcb3afd577d465e",
+  "controller_input": "results/runs/p01_speaker/P3/spec.json",
+  "controller_mode": "verified_initial_spec"
+}

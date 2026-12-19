@@ -1,0 +1,53 @@
+{
+  "product_id": "p04_headphones",
+  "pipeline_id": "P2",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19997,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 9,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 6,
+    "volume": 0.5273178674803245,
+    "bbox_extents": [
+      1.972557008266449,
+      1.9956759810447693,
+      1.9312530159950256
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse",
+      "baked_shadow"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks proper depth compared to the front and sides. There are dark baked shadows on the underside, indicating improper lighting setup."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2779576870583756,
+    "multiview_mean": 0.18751069997390837,
+    "front_back_consistency": 0.993824458764446
+  },
+  "clip_evaluated": true,
+  "repair_enabled": false,
+  "passed": false,
+  "recommended_actions": [
+    "Adjust the lighting parameters to eliminate baked shadows.",
+    "Ensure the rear enclosure has proper depth and curvature."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 261.9402745740008,
+  "latency_2d_sec": 27.138548860999435,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

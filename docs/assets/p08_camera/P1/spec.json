@@ -1,0 +1,39 @@
+{
+  "product_id": "p08_camera",
+  "raw_prompt": "minimalist anodized aluminum instant camera",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The requested product is a minimalist anodized aluminum instant camera, which does not pose any physical safety risks."
+  },
+  "structural_plan": {
+    "silhouette": "A minimalist anodized aluminum instant camera with a compact rectangular form factor, featuring a clean front interface and a solid rear housing.",
+    "proportions": "W:D:H = 1.5 : 1.0 : 1.2, approximate dimensions: 150mm × 90mm × 100mm, wall thickness: R4mm.",
+    "support_base": "Flat resting base with a recessed circular silicone foot ring to ensure stable placement and proper center-of-mass alignment.",
+    "key_components": [
+      "Anodized aluminum front panel with a clear lens and control dials, attached to a solid aluminum rear housing.",
+      "Control dials with tactile knurling for easy operation, recessed to prevent accidental activation.",
+      "Clean enclosed rear housing with a flush recessed film slot and a subtle chamfered edge for a seamless appearance."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "anodized aluminum",
+    "secondary_material": "none",
+    "color_palette": [
+      "matte warm alabaster"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of minimalist anodized aluminum instant camera, matte warm alabaster, clean front interface and solid rear housing, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1008
+  }
+}

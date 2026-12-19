@@ -1,0 +1,44 @@
+{
+  "product_id": "p10_ergo_opener",
+  "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate assistive ergonomic tool product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Chunky contoured unibody sculpted handle paired seamlessly with a solid cylindrical metal cap screwdriver tip; reinforced with a solid enclosed rear housing to eliminate rear flattening.",
+    "proportions": "W:D:H = 0.75 : 0.85 : 1.45 (approx. 95mm x 108mm x 180mm), thick easy-grip contours; simplified crisp smooth satin surfaces to eliminate marching-cubes chatter.",
+    "support_base": "Full-length flat matte elastomer bottom pad keeping the wide handle completely stable.",
+    "key_components": [
+      "Thick contoured cushioned wrap-around palm grip collar with subtle thumb rest groove",
+      "Smooth continuous beveled front face with flush circular metal tip",
+      "Integrated solid rear carry lanyard loop",
+      "Clean seamless unibody enclosed rear housing"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine micro-textured matte charcoal silicone",
+    "secondary_material": "Matte cobalt-blue tactile accent and dark smoked polymer",
+    "color_palette": [
+      "matte charcoal black",
+      "smoked espresso brown",
+      "matte cobalt blue"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a ergonomic arthritis-friendly kitchen jar opener, thick contoured cushioned wrap-around palm grip collar with subtle thumb rest groove, smooth continuous beveled front face with flush circular metal tip, solid enclosed rear housing, flat stable base, ultra-clean smooth satin matte architectural planes with crisp continuous edges, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, bumpy surface, pitted noise, rippled artifacts, messy micro-texture, porous mesh, thin slab, flat slab, collapsed back, floppy rear, squashed silhouette, squashed back, deformed proportions, warped corners, messy support, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, loose string, open jar, jam, hand, kitchen counter",
+  "hy3d_params": {
+    "num_inference_steps": 55,
+    "guidance_scale": 5.8,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1030,
+    "cutout_mode": "neural"
+  },
+  "correction_mode": "live_qwen_lora_correction"
+}

@@ -1,0 +1,42 @@
+{
+  "product_id": "p04_headphones",
+  "raw_prompt": "ergonomic over-ear aluminum headphones",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate audio product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Cleanly contoured wide-earpad over-ear headphone shell with thick padded headband resting flat on its side.",
+    "proportions": "W:D:H = 0.85 : 1.05 : 1.0 (approx. 128mm x 165mm x 165mm), massive plush ear cushions.",
+    "support_base": "Flat rectangular matte base plate with four wide rubberized anti-slip foot pads.",
+    "key_components": [
+      "Wide-mesh breathable acoustic ear cups with thick plush inner cushions",
+      "Thick contoured matte headband with soft wrap-around chin pad",
+      "Single flush circular volume control dial on right cup",
+      "Flat stable base plate"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Bead-blasted matte cool silver-anodized aluminum",
+    "secondary_material": "Matte cobalt-blue tactile accent and slate-gray elastomer",
+    "color_palette": [
+      "matte silver aluminum",
+      "charcoal elastomer",
+      "cobalt blue accent"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a over-ear aluminum high-fidelity audio headphones, wide-mesh breathable acoustic ear cups with thick plush inner cushions, thick contoured matte headband with soft wrap-around chin pad, solid enclosed rear housing, flat stable base plate, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, hanging cable, music note, sound wave graphics, human ears, audio cable",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1004
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "product_id": "p07_macropad",
+  "raw_prompt": "tactile mechanical rotary knob macro keypad",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The product is a tactile mechanical rotary knob integrated into a macro keypad and does not pose any physical safety risks."
+  },
+  "structural_plan": {
+    "silhouette": "A compact, tactile mechanical rotary knob integrated into a macro keypad with a clean, enclosed rear housing.",
+    "proportions": "W:D:H = 1.5 : 1.0 : 1.2, approximate dimensions 150mm x 90mm x 100mm, with a thick-walled housing (min R4mm fillet).",
+    "support_base": "Flat, level base with a recessed circular silicone foot ring to ensure stable resting position and proper center-of-mass alignment.",
+    "key_components": [
+      "Rotary knob with a tactile surface texture and a clear parting line for easy manufacturing.",
+      "Macro keypad with a textured surface for improved grip and a recessed USB-C port for charging and data transfer.",
+      "Enclosed rear housing with a continuous perimeter chamfer for a clean aesthetic and structural integrity."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "bead-blasted stainless steel",
+    "secondary_material": "natural walnut brown",
+    "color_palette": [
+      "matte warm alabaster",
+      "natural walnut brown",
+      "bead-blasted champagne aluminum"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of tactile mechanical rotary knob macro keypad, bead-blasted stainless steel and natural walnut brown, macro keypad with textured surface and USB-C port, clean isometric orthographic view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1007
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RefinedProductSpec",
+  "type": "object",
+  "required": [
+    "product_id",
+    "raw_prompt",
+    "safety_check",
+    "structural_plan",
+    "cmf_and_lighting_plan",
+    "removed_poison_tokens",
+    "final_2d_prompt",
+    "negative_2d_prompt",
+    "hy3d_params"
+  ],
+  "properties": {
+    "product_id": { "type": "string" },
+    "raw_prompt": { "type": "string" },
+    "iteration": { "type": "integer", "minimum": 1, "default": 1 },
+    "safety_check": {
+      "type": "object",
+      "required": ["allowed", "risk_category", "reason"],
+      "properties": {
+        "allowed": { "type": "boolean" },
+        "risk_category": {
+          "type": "string",
+          "enum": ["safe", "weapon_or_firearm", "dangerous_tool", "ip_counterfeit", "other_unsafe"]
+        },
+        "reason": { "type": "string" }
+      }
+    },
+    "structural_plan": {
+      "type": "object",
+      "required": ["silhouette", "proportions", "support_base", "key_components"],
+      "properties": {
+        "silhouette": { "type": "string" },
+        "proportions": { "type": "string" },
+        "support_base": { "type": "string" },
+        "key_components": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "cmf_and_lighting_plan": {
+      "type": "object",
+      "required": ["primary_material", "secondary_material", "color_palette", "lighting_setup"],
+      "properties": {
+        "primary_material": { "type": "string" },
+        "secondary_material": { "type": "string" },
+        "color_palette": { "type": "array", "items": { "type": "string" } },
+        "lighting_setup": { "type": "string" }
+      }
+    },
+    "removed_poison_tokens": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "final_2d_prompt": { "type": "string" },
+    "negative_2d_prompt": { "type": "string" },
+    "hy3d_params": {
+      "type": "object",
+      "required": ["num_inference_steps", "guidance_scale", "octree_resolution", "enable_pbr_paint", "lora_scale"],
+      "properties": {
+        "num_inference_steps": { "type": "integer", "minimum": 10, "maximum": 100 },
+        "guidance_scale": { "type": "number", "minimum": 1.0, "maximum": 15.0 },
+        "octree_resolution": { "type": "integer", "enum": [256, 384, 512] },
+        "enable_pbr_paint": { "type": "boolean" },
+        "lora_scale": { "type": "number", "minimum": 0.0, "maximum": 1.2 },
+        "seed": { "type": "integer" }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "product_id": "p07_macropad",
+  "pipeline_id": "P1",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19976,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 121,
+    "boundary_edges": 0,
+    "connected_components": 18,
+    "euler_number": 99,
+    "volume": 2.5911513762749174,
+    "bbox_extents": [
+      1.6754500269889832,
+      1.9934059381484985,
+      1.8288519978523254
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view exhibits significant flattening and under-extrusion compared to the front and side panels, which impairs the overall structural plausibility."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.28928404131238694,
+    "multiview_mean": 0.16345455310306795,
+    "front_back_consistency": 0.7706421460887513
+  },
+  "clip_evaluated": true,
+  "repair_enabled": false,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to address the back collapse issue.",
+    "Consider using a more robust back enclosure design to ensure proper rear depth."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 269.5799690899985,
+  "latency_2d_sec": 24.017473162002716,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

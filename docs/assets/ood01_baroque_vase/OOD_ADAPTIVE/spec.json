@@ -1,0 +1,45 @@
+{
+  "product_id": "ood01_baroque_vase",
+  "raw_prompt": "ornate baroque carved cobalt-and-gold relief porcelain amphora vase",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate home decor vessel product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Classical flared ovoid amphora vase with crisp vertical fluting, broad flared foot ring, and subtle top collar lip; reinforced with a solid enclosed rear housing to eliminate back flattening.",
+    "proportions": "W:D:H = 1.0 : 1.0 : 1.48 (approx. 155mm x 155mm x 230mm), clean continuous smooth surfaces; simplified crisp architectural planes to eliminate marching-cubes chatter.",
+    "support_base": "Wide flat circular matte ceramic base ring keeping the tall vessel firmly planted; simplified crisp architectural planes to eliminate marching-cubes chatter.",
+    "key_components": [
+      "Smooth ovoid cylindrical body with crisp vertical fluting",
+      "Single continuous solid side handle loop seamlessly joined to upper rim",
+      "Clean stepped foot ring and top collar transition",
+      "Subtle recessed matte interior matte ceramic base ring",
+      "Simplified crisp orthogonal architectural planes to eliminate marching-cubes chatter"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Bead-blasted matte charcoal anodized stainless steel",
+    "secondary_material": "Matte cobalt-blue glazed stoneware ceramic and satin brushed copper hardware",
+    "color_palette": [
+      "matte charcoal steel",
+      "cobalt blue ceramic",
+      "satin muted copper"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio ornate baroque carved cobalt-and-gold relief porcelain amphora vase, isolated single object floating on pure solid #FFFFFF white background, shadowless diffused studio lighting, 3/4 view,  smooth ovoid cylindrical body with crisp vertical fluting, single continuous solid side handle loop seamlessly joined to upper rim, solid enclosed rear housing, flat stable base, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, liquid pouring, wet glaze, mirror glass reflection, loose cloth drapery",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.15,
+    "seed": 2002,
+    "cutout_mode": "neural"
+  },
+  "correction_mode": "live_qwen_lora_correction"
+}

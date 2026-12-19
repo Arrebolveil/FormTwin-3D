@@ -1,0 +1,44 @@
+{
+  "product_id": "p04_headphones",
+  "raw_prompt": "ergonomic over-ear aluminum headphones",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate audio product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Cleanly contoured wide-earpad over-ear headphone shell with thick padded headband resting flat on its side; reinforced with a subtle chamfered rear vertical parting groove to ensure solid 360-degree rear support.",
+    "proportions": "W:D:H = 0.85 : 1.05 : 1.0 (approx. 128mm x 165mm x 165mm), massive plush ear cushions; simplified crisp smooth satin surfaces with bold clean fillets to eliminate marching-cubes chatter.",
+    "support_base": "Flat rectangular matte base plate with four wide rubberized anti-slip foot pads; cleanly machined into the main shell for zero separation gap.",
+    "key_components": [
+      "Wide-mesh breathable acoustic ear cups with thick plush inner cushions",
+      "Thick contoured matte headband with soft wrap-around chin pad",
+      "Single flush circular volume control dial on right cup",
+      "Flat stable base plate"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Bead-blasted matte cool silver-anodized aluminum",
+    "secondary_material": "Matte cobalt-blue tactile accent and slate-gray elastomer",
+    "color_palette": [
+      "matte silver aluminum",
+      "charcoal elastomer",
+      "cobalt blue accent"
+    ],
+    "lighting_setup": "360-degree soft even diffuse shadowless studio lighting on pure seamless solid white #FFFFFF background, zero floor contact shadow, zero ambient occlusion darkening, 100% matte PBR albedo."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a over-ear aluminum high-fidelity audio headphones, wide-mesh breathable acoustic ear cups with thick plush inner cushions, thick contoured matte headband with soft wrap-around chin pad, solid enclosed rear housing, flat stable base plate, ultra-clean smooth satin matte architectural planes with crisp continuous fillets, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, bumpy surface, pitted noise, rippled artifacts, messy micro-texture, porous mesh, dark underside, flat matte underside, bumpy rear, collapsed rear, shadow underside, ambient occlusion shading, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, hanging cable, music note, sound wave graphics, human ears, audio cable",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 5.8,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1005,
+    "cutout_mode": "neural"
+  },
+  "correction_mode": "live_qwen_lora_correction"
+}

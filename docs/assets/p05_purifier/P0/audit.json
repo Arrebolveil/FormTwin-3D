@@ -1,0 +1,53 @@
+{
+  "product_id": "p05_purifier",
+  "pipeline_id": "P0",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19958,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 12,
+    "boundary_edges": 0,
+    "connected_components": 2,
+    "euler_number": -30,
+    "volume": 0.11645153343801169,
+    "bbox_extents": [
+      1.9959730505943298,
+      1.5005750060081482,
+      1.423479974269867
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.0,
+    "structural_plausibility": 3.5,
+    "defects_detected": [
+      "back_collapse",
+      "baked_shadow"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks depth compared to the front, resulting in a collapsed appearance. There are also dark baked shadows on the underside, which are not desirable."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2890428424371157,
+    "multiview_mean": 0.15793534435005493,
+    "front_back_consistency": 0.9291215912742172
+  },
+  "clip_evaluated": true,
+  "repair_enabled": false,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to improve the back consistency.",
+    "Add 'ambient occlusion' to the negative_2d_prompt to reduce baked shadows."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 268.4943393079993,
+  "latency_2d_sec": 24.585776697000256,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

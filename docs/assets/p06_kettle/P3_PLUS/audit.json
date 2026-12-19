@@ -1,0 +1,66 @@
+{
+  "product_id": "p06_kettle",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19748,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 80,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": -166,
+    "volume": 0.1543547251890044,
+    "bbox_extents": [
+      1.8758749961853027,
+      1.3213120102882385,
+      1.9936920404434204
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view exhibits significant flattening and under-extrusion compared to the front and side views, which impairs the overall structural plausibility."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2616281823097446,
+    "multiview_mean": 0.1828029665382255,
+    "front_back_consistency": 0.8783844786538423
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "repaired_colors",
+  "render_visual_kind": "vertex",
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to address the back collapse issue.",
+    "Refine the model's back enclosure to ensure it matches the front and side profiles."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.3319549560546875,
+  "source_foreground_fraction": 0.37902355194091797,
+  "components_dropped": 1,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 1.7451612920003754,
+  "latency_3d_sec": 378.1512381100001,
+  "latency_2d_sec": 24.363097397000274,
+  "gpu_name": "NVIDIA L4",
+  "correction_mode": "live_qwen_lora_correction",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "246fce50ee6325834166bd12134b65c1800d225aef5187fc0cee039c37b1baa4",
+  "controller_input": "results/runs/p06_kettle/P3/iteration_1/spec.json",
+  "controller_mode": "live_qwen_lora_correction"
+}

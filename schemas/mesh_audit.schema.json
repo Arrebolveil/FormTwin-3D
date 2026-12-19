@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MeshAuditReport",
+  "type": "object",
+  "required": [
+    "product_id",
+    "pipeline_id",
+    "iteration",
+    "geometry",
+    "visual_audit",
+    "clip_metrics",
+    "passed",
+    "recommended_actions"
+  ],
+  "properties": {
+    "product_id": { "type": "string" },
+    "pipeline_id": { "type": "string", "enum": ["P0", "P1", "P2", "P3", "SMOKE", "OOD", "P3_PLUS", "OOD_ADAPTIVE"] },
+    "iteration": { "type": "integer", "minimum": 1 },
+    "geometry": {
+      "type": "object",
+      "required": [
+        "vertex_count",
+        "face_count",
+        "is_watertight_raw",
+        "is_watertight_repaired",
+        "non_manifold_edges",
+        "boundary_edges",
+        "connected_components",
+        "euler_number",
+        "volume",
+        "bbox_extents",
+        "base_stability_ok"
+      ],
+      "properties": {
+        "vertex_count": { "type": "integer" },
+        "face_count": { "type": "integer" },
+        "is_watertight_raw": { "type": "boolean" },
+        "is_watertight_repaired": { "type": "boolean" },
+        "non_manifold_edges": { "type": "integer" },
+        "boundary_edges": { "type": "integer" },
+        "connected_components": { "type": "integer" },
+        "euler_number": { "type": "integer" },
+        "volume": { "type": "number" },
+        "bbox_extents": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "base_stability_ok": { "type": "boolean" }
+      }
+    },
+    "visual_audit": {
+      "type": "object",
+      "required": [
+        "auditor_model",
+        "overall_score",
+        "front_fidelity",
+        "back_consistency",
+        "material_cleanliness",
+        "structural_plausibility",
+        "defects_detected",
+        "critique_summary"
+      ],
+      "properties": {
+        "auditor_model": { "type": "string" },
+        "overall_score": { "type": "number", "minimum": 1.0, "maximum": 5.0 },
+        "front_fidelity": { "type": "number", "minimum": 1.0, "maximum": 5.0 },
+        "back_consistency": { "type": "number", "minimum": 1.0, "maximum": 5.0 },
+        "material_cleanliness": { "type": "number", "minimum": 1.0, "maximum": 5.0 },
+        "structural_plausibility": { "type": "number", "minimum": 1.0, "maximum": 5.0 },
+        "defects_detected": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "back_collapse",
+              "janus_multiface",
+              "baked_shadow",
+              "floating_parts",
+              "surface_noise",
+              "prompt_mismatch",
+              "texture_seam",
+              "none"
+            ]
+          }
+        },
+        "critique_summary": { "type": "string" }
+      }
+    },
+    "clip_metrics": {
+      "type": "object",
+      "required": ["ref_to_prompt", "multiview_mean", "front_back_consistency"],
+      "properties": {
+        "ref_to_prompt": { "type": "number" },
+        "multiview_mean": { "type": "number" },
+        "front_back_consistency": { "type": "number" }
+      }
+    },
+    "passed": { "type": "boolean" },
+    "recommended_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

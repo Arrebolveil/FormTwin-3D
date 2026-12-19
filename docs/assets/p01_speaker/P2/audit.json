@@ -1,0 +1,52 @@
+{
+  "product_id": "p01_speaker",
+  "pipeline_id": "P2",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19997,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 11,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 8,
+    "volume": 0.3150411694770154,
+    "bbox_extents": [
+      1.994102954864502,
+      1.995144009590149,
+      0.9951519966125488
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks proper depth compared to the front and side views. The bottom view shows a jagged edge, indicating instability."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2894774453959261,
+    "multiview_mean": 0.1607446056650186,
+    "front_back_consistency": 0.9855040403881035
+  },
+  "clip_evaluated": true,
+  "repair_enabled": false,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to improve back consistency.",
+    "Ensure the model is watertight and has a stable base."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 238.78075016100001,
+  "latency_2d_sec": 25.49691946599978,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

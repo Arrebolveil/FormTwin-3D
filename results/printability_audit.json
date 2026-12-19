@@ -1,0 +1,635 @@
+{
+  "summary": {
+    "source_mode": "p3plus",
+    "target_max_extent_mm": 120.0,
+    "assumptions": {
+      "shell_thickness_mm": 1.2,
+      "infill_pct": 20,
+      "pla_density_g_cm3": 1.24,
+      "fdm_effective_rate_cm3_hr": 12.0,
+      "overhang_angle_deg": 45.0
+    },
+    "total_audited": 13,
+    "watertight_count": 7,
+    "stable_watertight_count": 7,
+    "all_slices_closed_watertight": 7,
+    "mean_pla_mass_g_wt": 135.0,
+    "mean_print_time_min_wt": 544.3,
+    "mean_overhang_pct_wt": 9.14,
+    "mean_stability_margin_mm_stable": 24.92,
+    "hero_product": "p08_camera"
+  },
+  "records": [
+    {
+      "product_id": "ood01_baroque_vase",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "stl_path": "docs/assets/ood01_baroque_vase/OOD_ADAPTIVE/mesh_printable.stl",
+      "public_path": "docs/assets/ood01_baroque_vase/OOD_ADAPTIVE/mesh_printable.stl",
+      "width_mm": 120.0,
+      "depth_mm": 107.14,
+      "height_mm": 113.52,
+      "is_watertight": true,
+      "euler_number": -2,
+      "face_count": 39966,
+      "volume_cm3": 532.49,
+      "surface_area_cm2": 428.55,
+      "effective_extruded_cm3": 147.64,
+      "pla_mass_g": 183.07,
+      "fdm_print_time_min": 738.2,
+      "overhang_area_pct": 10.12,
+      "overhang_face_count": 3128,
+      "base_stability_ok": true,
+      "stability_margin_mm": 25.67,
+      "slice_total_loops": 7,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 22.7,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 56.76,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 90.82,
+          "loops": 5,
+          "closed_loops": 5,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "ood02_coral_chair",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "stl_path": "docs/assets/ood02_coral_chair/OOD_ADAPTIVE/mesh_printable.stl",
+      "public_path": "docs/assets/ood02_coral_chair/OOD_ADAPTIVE/mesh_printable.stl",
+      "width_mm": 105.41,
+      "depth_mm": 102.84,
+      "height_mm": 120.0,
+      "is_watertight": false,
+      "euler_number": -410,
+      "face_count": 39880,
+      "volume_cm3": 114.79,
+      "surface_area_cm2": 487.96,
+      "effective_extruded_cm3": 69.8,
+      "pla_mass_g": 86.55,
+      "fdm_print_time_min": 349.0,
+      "overhang_area_pct": 17.99,
+      "overhang_face_count": 5637,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 39,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 20,
+          "closed_loops": 20,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 6,
+          "closed_loops": 6,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 13,
+          "closed_loops": 13,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "ood03_astrolabe",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "stl_path": "docs/assets/ood03_astrolabe/OOD_ADAPTIVE/mesh_printable.stl",
+      "public_path": "docs/assets/ood03_astrolabe/OOD_ADAPTIVE/mesh_printable.stl",
+      "width_mm": 120.0,
+      "depth_mm": 20.73,
+      "height_mm": 115.19,
+      "is_watertight": false,
+      "euler_number": -221,
+      "face_count": 39904,
+      "volume_cm3": 70.09,
+      "surface_area_cm2": 364.03,
+      "effective_extruded_cm3": 48.96,
+      "pla_mass_g": 60.72,
+      "fdm_print_time_min": 244.8,
+      "overhang_area_pct": 8.34,
+      "overhang_face_count": 2985,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 26,
+      "slice_closed_loops_pct": 96.15,
+      "all_slices_closed": false,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 23.04,
+          "loops": 9,
+          "closed_loops": 9,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 57.59,
+          "loops": 7,
+          "closed_loops": 7,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 92.15,
+          "loops": 10,
+          "closed_loops": 9,
+          "all_closed": false
+        }
+      ]
+    },
+    {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p01_speaker/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p01_speaker/P3_PLUS/mesh_printable.stl",
+      "width_mm": 77.87,
+      "depth_mm": 77.93,
+      "height_mm": 120.0,
+      "is_watertight": true,
+      "euler_number": 2,
+      "face_count": 39940,
+      "volume_cm3": 527.3,
+      "surface_area_cm2": 367.07,
+      "effective_extruded_cm3": 140.7,
+      "pla_mass_g": 174.47,
+      "fdm_print_time_min": 703.5,
+      "overhang_area_pct": 2.23,
+      "overhang_face_count": 854,
+      "base_stability_ok": true,
+      "stability_margin_mm": 30.19,
+      "slice_total_loops": 3,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p02_lamp/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p02_lamp/P3_PLUS/mesh_printable.stl",
+      "width_mm": 38.26,
+      "depth_mm": 120.0,
+      "height_mm": 93.02,
+      "is_watertight": true,
+      "euler_number": -16,
+      "face_count": 40000,
+      "volume_cm3": 14.34,
+      "surface_area_cm2": 92.66,
+      "effective_extruded_cm3": 11.76,
+      "pla_mass_g": 14.59,
+      "fdm_print_time_min": 58.8,
+      "overhang_area_pct": 9.84,
+      "overhang_face_count": 3648,
+      "base_stability_ok": true,
+      "stability_margin_mm": 18.5,
+      "slice_total_loops": 4,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 18.6,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 46.51,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 74.41,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p03_espresso/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p03_espresso/P3_PLUS/mesh_printable.stl",
+      "width_mm": 76.74,
+      "depth_mm": 120.0,
+      "height_mm": 117.97,
+      "is_watertight": false,
+      "euler_number": -101,
+      "face_count": 39941,
+      "volume_cm3": 463.47,
+      "surface_area_cm2": 599.77,
+      "effective_extruded_cm3": 150.27,
+      "pla_mass_g": 186.34,
+      "fdm_print_time_min": 751.4,
+      "overhang_area_pct": 19.12,
+      "overhang_face_count": 5897,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 6,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 23.59,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 58.99,
+          "loops": 4,
+          "closed_loops": 4,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 94.38,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p04_headphones/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p04_headphones/P3_PLUS/mesh_printable.stl",
+      "width_mm": 59.75,
+      "depth_mm": 102.41,
+      "height_mm": 120.0,
+      "is_watertight": false,
+      "euler_number": -36,
+      "face_count": 39954,
+      "volume_cm3": 110.73,
+      "surface_area_cm2": 386.4,
+      "effective_extruded_cm3": 59.24,
+      "pla_mass_g": 73.46,
+      "fdm_print_time_min": 296.2,
+      "overhang_area_pct": 10.26,
+      "overhang_face_count": 3752,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 11,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 7,
+          "closed_loops": 7,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p05_purifier/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p05_purifier/P3_PLUS/mesh_printable.stl",
+      "width_mm": 96.71,
+      "depth_mm": 97.66,
+      "height_mm": 120.0,
+      "is_watertight": true,
+      "euler_number": 2,
+      "face_count": 39876,
+      "volume_cm3": 861.93,
+      "surface_area_cm2": 502.36,
+      "effective_extruded_cm3": 220.61,
+      "pla_mass_g": 273.56,
+      "fdm_print_time_min": 1103.1,
+      "overhang_area_pct": 3.51,
+      "overhang_face_count": 1199,
+      "base_stability_ok": true,
+      "stability_margin_mm": 47.07,
+      "slice_total_loops": 3,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p06_kettle/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p06_kettle/P3_PLUS/mesh_printable.stl",
+      "width_mm": 112.91,
+      "depth_mm": 79.53,
+      "height_mm": 120.0,
+      "is_watertight": false,
+      "euler_number": -203,
+      "face_count": 39930,
+      "volume_cm3": 33.66,
+      "surface_area_cm2": 672.28,
+      "effective_extruded_cm3": 33.66,
+      "pla_mass_g": 41.73,
+      "fdm_print_time_min": 168.3,
+      "overhang_area_pct": 16.46,
+      "overhang_face_count": 4014,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 8,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 3,
+          "closed_loops": 3,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 3,
+          "closed_loops": 3,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p07_macropad/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p07_macropad/P3_PLUS/mesh_printable.stl",
+      "width_mm": 40.65,
+      "depth_mm": 120.0,
+      "height_mm": 39.6,
+      "is_watertight": true,
+      "euler_number": 4,
+      "face_count": 39988,
+      "volume_cm3": 97.71,
+      "surface_area_cm2": 168.18,
+      "effective_extruded_cm3": 35.69,
+      "pla_mass_g": 44.25,
+      "fdm_print_time_min": 178.4,
+      "overhang_area_pct": 13.94,
+      "overhang_face_count": 5172,
+      "base_stability_ok": true,
+      "stability_margin_mm": 7.96,
+      "slice_total_loops": 7,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 7.92,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 19.8,
+          "loops": 2,
+          "closed_loops": 2,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 31.68,
+          "loops": 3,
+          "closed_loops": 3,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p08_camera",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p08_camera/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p08_camera/P3_PLUS/mesh_printable.stl",
+      "width_mm": 120.0,
+      "depth_mm": 75.46,
+      "height_mm": 112.19,
+      "is_watertight": true,
+      "euler_number": 2,
+      "face_count": 39968,
+      "volume_cm3": 542.69,
+      "surface_area_cm2": 497.98,
+      "effective_extruded_cm3": 156.34,
+      "pla_mass_g": 193.87,
+      "fdm_print_time_min": 781.7,
+      "overhang_area_pct": 16.92,
+      "overhang_face_count": 4903,
+      "base_stability_ok": true,
+      "stability_margin_mm": 30.41,
+      "slice_total_loops": 3,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 22.44,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 56.09,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 89.75,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p09_powerbank/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p09_powerbank/P3_PLUS/mesh_printable.stl",
+      "width_mm": 88.28,
+      "depth_mm": 87.21,
+      "height_mm": 120.0,
+      "is_watertight": false,
+      "euler_number": -1,
+      "face_count": 39956,
+      "volume_cm3": 848.69,
+      "surface_area_cm2": 549.31,
+      "effective_extruded_cm3": 222.47,
+      "pla_mass_g": 275.87,
+      "fdm_print_time_min": 1112.4,
+      "overhang_area_pct": 2.6,
+      "overhang_face_count": 990,
+      "base_stability_ok": false,
+      "stability_margin_mm": null,
+      "slice_total_loops": 3,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        }
+      ]
+    },
+    {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P3_PLUS",
+      "stl_path": "docs/assets/p10_ergo_opener/P3_PLUS/mesh_printable.stl",
+      "public_path": "docs/assets/p10_ergo_opener/P3_PLUS/mesh_printable.stl",
+      "width_mm": 50.62,
+      "depth_mm": 58.2,
+      "height_mm": 120.0,
+      "is_watertight": true,
+      "euler_number": -4,
+      "face_count": 39974,
+      "volume_cm3": 137.23,
+      "surface_area_cm2": 228.06,
+      "effective_extruded_cm3": 49.34,
+      "pla_mass_g": 61.18,
+      "fdm_print_time_min": 246.7,
+      "overhang_area_pct": 7.42,
+      "overhang_face_count": 2333,
+      "base_stability_ok": true,
+      "stability_margin_mm": 14.64,
+      "slice_total_loops": 5,
+      "slice_closed_loops_pct": 100.0,
+      "all_slices_closed": true,
+      "slices": [
+        {
+          "z_frac": 0.2,
+          "z_mm": 24.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.5,
+          "z_mm": 60.0,
+          "loops": 1,
+          "closed_loops": 1,
+          "all_closed": true
+        },
+        {
+          "z_frac": 0.8,
+          "z_mm": 96.0,
+          "loops": 3,
+          "closed_loops": 3,
+          "all_closed": true
+        }
+      ]
+    }
+  ]
+}

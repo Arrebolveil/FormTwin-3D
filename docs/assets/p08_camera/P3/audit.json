@@ -1,0 +1,52 @@
+{
+  "product_id": "p08_camera",
+  "pipeline_id": "P3",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19978,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 42,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 23,
+    "volume": 2.497223857838978,
+    "bbox_extents": [
+      1.419845998287201,
+      1.2806519865989685,
+      1.9966220259666443
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.0,
+    "front_fidelity": 4.5,
+    "back_consistency": 3.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks depth compared to the front and side panels. The back does not maintain the same level of detail as the front, which could lead to confusion about the product's intended design."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.29737043447613754,
+    "multiview_mean": 0.20928959789981802,
+    "front_back_consistency": 0.9720036580187081
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to improve the back consistency.",
+    "Consider adding more depth to the rear enclosure to match the front and side panels."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 378.51000180999995,
+  "latency_2d_sec": 24.852057004000017,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

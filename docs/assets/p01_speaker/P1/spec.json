@@ -1,0 +1,40 @@
+{
+  "product_id": "p01_speaker",
+  "raw_prompt": "minimalist wooden Bluetooth speaker",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The product is a minimalist wooden Bluetooth speaker, which does not pose any physical safety risks."
+  },
+  "structural_plan": {
+    "silhouette": "A minimalist wooden Bluetooth speaker with a compact rectangular form factor, featuring a clean front face and a solid enclosed rear housing.",
+    "proportions": "W:D:H = 1.6 : 1.0 : 1.1, approximate dimensions: 180mm × 95mm × 110mm, with visible wall thickness of R4mm.",
+    "support_base": "The speaker rests on a flat chamfered underside with a footprint of 180mm × 95mm, ensuring a stable resting position and enclosing the vertical center of mass.",
+    "key_components": [
+      "Front face with a recessed Bluetooth button and a smooth matte finish.",
+      "Enclosed rear housing with a flush recessed USB-C port bay and a continuous perimeter chamfer.",
+      "Flat chamfered underside for a stable resting base."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "natural walnut brown",
+    "secondary_material": "bead-blasted champagne aluminum",
+    "color_palette": [
+      "natural walnut brown",
+      "bead-blasted champagne aluminum"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of minimalist wooden Bluetooth speaker, natural walnut brown and bead-blasted champagne aluminum, front face with recessed Bluetooth button and smooth matte finish, enclosed rear housing with flush recessed USB-C port bay and continuous perimeter chamfer, flat chamfered underside for stable resting base, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1001
+  }
+}

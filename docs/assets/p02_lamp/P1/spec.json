@@ -1,0 +1,39 @@
+{
+  "product_id": "p02_lamp",
+  "raw_prompt": "articulated matte metal desk lamp",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The requested product is a modern articulated desk lamp with a matte metal finish, which does not pose any physical safety risks."
+  },
+  "structural_plan": {
+    "silhouette": "A modern articulated desk lamp with a matte metal finish, featuring a flexible arm and a compact base.",
+    "proportions": "W:D:H = 1.5 : 1.0 : 1.2, with approximate dimensions of 200mm x 100mm x 120mm. Wall thickness is approximately 3mm, with rounded edges (R4mm).",
+    "support_base": "The base is a flat circular plinth with a diameter of 100mm, providing a stable resting surface. The lamp's vertical center of mass is centered within this footprint, ensuring stability.",
+    "key_components": [
+      "The articulated arm connects to a compact base, with a clear front-to-back functional hierarchy. The arm has a flexible joint at the base and a smooth, matte finish.",
+      "The base includes a recessed circular silicone foot ring for added stability and a non-slip surface.",
+      "The lampshade is enclosed with a clean rear structure, ensuring no rear ambiguity during 3D reconstruction."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "matte metal",
+    "secondary_material": "none",
+    "color_palette": [
+      "matte warm alabaster"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of articulated matte metal desk lamp, matte warm alabaster, smooth matte finish, flexible arm joint, compact base, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1002
+  }
+}

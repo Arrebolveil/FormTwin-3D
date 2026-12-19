@@ -1,0 +1,49 @@
+{
+  "product_id": "p01_speaker",
+  "pipeline_id": "P3",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19997,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 11,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 8,
+    "volume": 0.3150411694770154,
+    "bbox_extents": [
+      1.994102954864502,
+      1.995144009590149,
+      0.9951519966125488
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The speaker model exhibits high fidelity in its front and side views, maintaining a clean and coherent structure. The back view appears consistent with the front, ensuring a seamless integration. The top and bottom views show a flat, continuous base without any jagged edges or dark baked shadows."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2894774453959261,
+    "multiview_mean": 0.16051591231338586,
+    "front_back_consistency": 0.9854667812293416
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 245.51984288700032,
+  "latency_2d_sec": 26.205145429999902,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

@@ -1,0 +1,49 @@
+{
+  "product_id": "p09_powerbank",
+  "pipeline_id": "P3",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 20001,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 4,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 5,
+    "volume": 0.10246643343863786,
+    "bbox_extents": [
+      1.9961840510368347,
+      1.995021939277649,
+      0.1966309994459152
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp geometry with proper component layout and proportions. The back view appears consistent with the front, maintaining a clean and coherent rear enclosure without any signs of flattening or collapse. The left and right views exhibit plausible structural depth and alignment. The top view displays clean symmetry and coherent thickness, while the bottom view shows a flat, continuous support base. There are no visible defects or baked shadows."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2149457972311541,
+    "multiview_mean": 0.1421313898727893,
+    "front_back_consistency": 0.9762856416054148
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 241.8646353700001,
+  "latency_2d_sec": 26.20727514300006,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

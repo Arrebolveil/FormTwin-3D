@@ -1,0 +1,42 @@
+{
+  "product_id": "p03_espresso",
+  "raw_prompt": "compact retro stainless steel espresso machine",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate kitchen appliance product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Compact upright cylindrical espresso machine with a thick chamfered top lid, solid vertical milk tank, and recessed circular frothing port.",
+    "proportions": "W:D:H = 1.0 : 1.0 : 1.48 (approx. 155mm x 155mm x 229mm), heavy monolithic cylinder.",
+    "support_base": "Full-diameter flat circular matte silicone foot ring keeping the vertical center of mass low.",
+    "key_components": [
+      "Cylindrical matte outer shell with clean horizontal parting line",
+      "Thick contoured top lid with flush circular touch button",
+      "Integrated solid vertical milk reservoir with subtle side vent slot",
+      "Clean enclosed rear face"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine-brushed matte charcoal anodized stainless steel",
+    "secondary_material": "Matte cobalt-blue tactile accent and satin titanium dial",
+    "color_palette": [
+      "matte charcoal steel",
+      "satin cool titanium",
+      "subtle cobalt blue"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a retro brushed stainless steel espresso machine, cylindrical matte outer shell with clean horizontal parting line, thick contoured top lid with flush circular touch button, solid enclosed rear housing, flat stable base, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, coffee cup, espresso liquid, power cord",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1003
+  }
+}

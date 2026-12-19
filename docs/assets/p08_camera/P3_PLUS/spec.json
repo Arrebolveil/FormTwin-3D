@@ -1,0 +1,43 @@
+{
+  "product_id": "p08_camera",
+  "raw_prompt": "minimalist anodized aluminum instant camera",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate consumer optical product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Classic upright rectangular matte instant camera with recessed matte dark matte film window, flush circular shutter button, and subtle top brand accent dot.",
+    "proportions": "W:D:H = 1.0 : 0.75 : 1.25 (approx. 145mm x 109mm x 176mm), clean monolithic rectangle.",
+    "support_base": "Full-area flat chamfered wooden base plate providing zero tipping risk.",
+    "key_components": [
+      "Recessed matte dark matte rectangular film frame window with subtle corner fillets",
+      "Flush circular matte dark shutter release button seated cleanly inside its circular recess",
+      "Subtle top circular brand accent dot and crisp clean front glass lens",
+      "Flat stable base plate with zero sharp protruding legs"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Bead-blasted matte silver-aluminum alloy",
+    "secondary_material": "Matte cobalt-blue anodized tactile accent and slate-gray elastomer",
+    "color_palette": [
+      "bead-blasted silver aluminum",
+      "matte slate gray",
+      "anodized cobalt blue"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a anodized aluminum retro instant camera, recessed matte dark matte film frame window, flush circular shutter button, solid enclosed rear housing, flat stable base, matte satin polymer surface, beaded rim edges, bead-blasted matte silver-aluminum alloy, matte slate-gray polymer base, clean smooth surfaced interior",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, open camera back, film paper, darkroom chemicals, power cable, messy studio props",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1008,
+    "cutout_mode": "neural"
+  }
+}

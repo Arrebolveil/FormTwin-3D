@@ -1,0 +1,49 @@
+{
+  "product_id": "p10_ergo_opener",
+  "pipeline_id": "P1",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 20002,
+    "face_count": 40000,
+    "is_watertight_raw": true,
+    "non_manifold_edges": 0,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 2,
+    "volume": 0.09415304251953216,
+    "bbox_extents": [
+      0.7381280064582825,
+      0.6456030011177063,
+      1.9945610165596008
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp geometry with proper proportions and material assignment. The back view maintains a clean, coherent rear enclosure without any flattening or hollowing. The left and right views exhibit good structural plausibility with no floating parts or surface noise. The top view displays clean symmetry, while the bottom view shows a flat, continuous support base."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.22982746346666663,
+    "multiview_mean": 0.19797189848517316,
+    "front_back_consistency": 0.9777218255650628
+  },
+  "clip_evaluated": true,
+  "repair_enabled": false,
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 500.4613941260004,
+  "latency_2d_sec": 67.74648401600007,
+  "gpu_name": "Tesla T4",
+  "peak_vram_gb": 6.986342906951904
+}

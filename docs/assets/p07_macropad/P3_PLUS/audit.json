@@ -1,0 +1,65 @@
+{
+  "product_id": "p07_macropad",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 20002,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 6,
+    "boundary_edges": 0,
+    "connected_components": 2,
+    "euler_number": 8,
+    "volume": 0.35916311187053634,
+    "bbox_extents": [
+      0.67569699883461,
+      1.9946140050888062,
+      0.658255010843277
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.0,
+    "front_fidelity": 4.5,
+    "back_consistency": 3.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view appears flattened and lacks depth compared to the front and side views. The back does not maintain the same level of detail as the front, indicating a potential issue with the rear hemisphere."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2112785388025843,
+    "multiview_mean": 0.1760654734475825,
+    "front_back_consistency": 0.946091347785924
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "restored_uv",
+  "render_visual_kind": "texture",
+  "passed": false,
+  "recommended_actions": [
+    "Explicitly specify a full-depth curved enclosed rear enclosure in final_2d_prompt and raise octree_resolution to 512 to resolve back_collapse"
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.2513093948364258,
+  "source_foreground_fraction": 0.3288917541503906,
+  "components_dropped": 0,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 2.1782410719997642,
+  "latency_3d_sec": 359.7730729189998,
+  "latency_2d_sec": 24.443412233000345,
+  "gpu_name": "NVIDIA L4",
+  "correction_mode": "live_qwen_lora_correction",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "5b8916ea445de8ac49d738e012c2e5ffa88f85d55901270d0379a571b5fe14db",
+  "controller_input": "results/runs/p07_macropad/P3/iteration_1/spec.json",
+  "controller_mode": "live_qwen_lora_correction"
+}

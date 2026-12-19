@@ -1,0 +1,62 @@
+{
+  "product_id": "p05_purifier",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19980,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 44,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 29,
+    "volume": 3.953456586279941,
+    "bbox_extents": [
+      1.60685396194458,
+      1.622630000114441,
+      1.993806004524231
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp geometry with proper proportions and material assignment. The back view appears consistent with the front, maintaining a clean and coherent rear enclosure without any visible back collapse or Janus duplication. The top and bottom views exhibit clean symmetry and a stable base. The overall structure is plausible and there are no surface noise or baked shadow issues."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2821665986891321,
+    "multiview_mean": 0.1663207456951911,
+    "front_back_consistency": 0.962405343758798
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "short_edge_uv",
+  "render_visual_kind": "texture",
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.40678882598876953,
+  "source_foreground_fraction": 0.41847991943359375,
+  "components_dropped": 0,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 3.225220280999565,
+  "latency_3d_sec": 370.935277734,
+  "latency_2d_sec": 25.790913890999946,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "b248e567bede395918baa3f066f41aff7f660d442eb682518717c95039050888",
+  "controller_input": "results/runs/p05_purifier/P3/iteration_1/spec.json",
+  "controller_mode": "verified_initial_spec"
+}

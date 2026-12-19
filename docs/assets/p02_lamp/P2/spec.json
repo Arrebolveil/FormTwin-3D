@@ -1,0 +1,42 @@
+{
+  "product_id": "p02_lamp",
+  "raw_prompt": "articulated matte metal desk lamp",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate desk peripherals product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Ergonomic sculpted C-clamp arm desk lamp with a wide flat circular shade resting squarely atop a thick cylindrical base column.",
+    "proportions": "W:D:H = 0.85 : 0.85 : 1.95 (approx. 145mm diameter x 340mm height), solid thick-walled C-arm.",
+    "support_base": "Heavy thick cylindrical weighted base column keeping the C-arm completely rigid.",
+    "key_components": [
+      "Thick solid C-shaped arm with flush satin aluminum head and soft-touch knurled rotary dimmer ring",
+      "Heavy circular matte diffuser shade with recessed satin inner baffle",
+      "Weighted cylindrical base column with flush circular power switch",
+      "Clean seamless 360-degree form"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine-brushed matte charcoal anodized stainless steel",
+    "secondary_material": "Matte cobalt-blue anodized tactile accent and slate-gray elastomer",
+    "color_palette": [
+      "matte charcoal steel",
+      "slate gray",
+      "cobalt blue"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a matte metal articulated desk lamp, thick solid C-shaped arm with flush satin aluminum head and soft-touch knurled rotary dimmer ring, heavy circular matte diffuser shade with recessed satin inner baffle, solid enclosed rear housing, flat stable base, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, bright LED glow, messy desk clutter, power cord cable, blown-out filament",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1002
+  }
+}

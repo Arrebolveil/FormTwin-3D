@@ -1,0 +1,40 @@
+{
+  "product_id": "p09_powerbank",
+  "raw_prompt": "modular transparent-window magnetic power bank",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The request for a modular transparent-window magnetic power bank does not describe any physical hazard."
+  },
+  "structural_plan": {
+    "silhouette": "A modular power bank with a transparent window for battery visibility, magnetically attachable modules, and a sleek rectangular form factor.",
+    "proportions": "W:D:H = 1.5 : 1.0 : 1.2, approx. 150mm x 90mm x 100mm, with visible wall thickness of R4mm.",
+    "support_base": "Flat rectangular base with chamfered edges, ensuring the vertical center of mass is within the footprint.",
+    "key_components": [
+      "Transparent window module with battery compartment and magnetic attachment points",
+      "Magnetic module with charging ports and LED indicators",
+      "Enclosed rear housing with clear acrylic sides and magnetic connectors"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "clear acrylic",
+    "secondary_material": "magnetic steel",
+    "color_palette": [
+      "translucent clear",
+      "polished silver"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of modular power bank with transparent window and magnetic attachments, clear acrylic and polished silver finishes, rectangular form factor, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1009
+  }
+}

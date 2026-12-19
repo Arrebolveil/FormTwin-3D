@@ -1,0 +1,66 @@
+{
+  "product_id": "ood03_astrolabe",
+  "pipeline_id": "OOD_ADAPTIVE",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19735,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 76,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": -184,
+    "volume": 0.32436019754666,
+    "bbox_extents": [
+      1.9997049570083618,
+      0.34539000689983373,
+      1.9195169806480408
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view exhibits significant flattening and under-extrusion compared to the front and side views, which impairs the overall structural plausibility."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.23624640627262491,
+    "multiview_mean": 0.15389744637993,
+    "front_back_consistency": 0.951346614120224
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "restored_uv",
+  "render_visual_kind": "texture",
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to address the back collapse issue.",
+    "Refine the prompt to ensure the rear enclosure is fully enclosed and detailed."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.38970470428466797,
+  "source_foreground_fraction": 0.5501089096069336,
+  "components_dropped": 8,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 2.2365110219998314,
+  "latency_3d_sec": 389.74202933099696,
+  "latency_2d_sec": 25.39205543800017,
+  "gpu_name": "NVIDIA L4",
+  "correction_mode": "live_qwen_lora_correction",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "dccc2667798409f4436e3e83664e167841b2e4d8221a346abb5859a2dc5165c7",
+  "controller_input": "results/runs/ood03_astrolabe/OOD/spec.json",
+  "controller_mode": "live_qwen_lora_correction"
+}

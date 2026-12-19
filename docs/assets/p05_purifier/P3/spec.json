@@ -1,0 +1,42 @@
+{
+  "product_id": "p05_purifier",
+  "raw_prompt": "cylindrical smart tabletop air purifier",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate home appliance product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Compact upright cylindrical tower with subtle fluted vertical ribs, clean recessed circular top grille, and flush front power button; reinforced with a solid enclosed rear housing matching the crisp front silhouette.",
+    "proportions": "W:D:H = 1.0 : 1.0 : 1.48 (approx. 175mm diameter x 260mm height), thick solid protective outer shell; simplified crisp architectural planes for clean 3D printing.",
+    "support_base": "Full-diameter flat circular matte elastomer base ring keeping the upright cylinder perfectly stable.",
+    "key_components": [
+      "Solid cylindrical outer housing with smooth continuous side surface",
+      "Recessed circular top lid with subtle acoustic perforations",
+      "Flush front dark circular power button and subtle lower status indicator dot",
+      "Clean enclosed rear panel with zero loose cables"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine micro-textured matte charcoal ABS polymer",
+    "secondary_material": "Matte warm sand polymer trim and soft-touch charcoal TPE grip",
+    "color_palette": [
+      "matte charcoal black",
+      "warm sand beige",
+      "matte charcoal gray"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a matte charcoal cylindrical smart tabletop air purifier, solid cylindrical outer housing with smooth continuous side surface, recessed circular top lid with subtle acoustic perforations, solid enclosed rear housing, flat stable base, ultra-clean smooth architectural planes with crisp continuous edges, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "chipped corners, rough surface, porous mesh, cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, fan blades, dust particles, power cord, messy desk",
+  "hy3d_params": {
+    "num_inference_steps": 55,
+    "guidance_scale": 5.8,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1005
+  }
+}

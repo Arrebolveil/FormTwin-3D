@@ -1,0 +1,49 @@
+{
+  "product_id": "p03_espresso",
+  "pipeline_id": "P3",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19992,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 5,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": -3,
+    "volume": 0.5394382273844109,
+    "bbox_extents": [
+      1.9956530332565308,
+      1.6252259612083435,
+      0.9586809873580933
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front panel shows crisp details and proper proportions. The back panel appears consistent with the front, maintaining a clean and coherent rear enclosure. The left and right panels exhibit good structural plausibility without any floating parts or surface noise. The top view displays clean symmetry, while the bottom view shows a flat, continuous support base. No baked shadows or texture discontinuities are observed."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.28567792730051517,
+    "multiview_mean": 0.1588220648744357,
+    "front_back_consistency": 0.960103856967629
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 255.80315464100022,
+  "latency_2d_sec": 27.000433004001025,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

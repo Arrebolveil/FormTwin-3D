@@ -1,0 +1,64 @@
+{
+  "scope": "core_48_run_benchmark_snapshot",
+  "project": "FormTwin-3D",
+  "verified_at": "2026-12-17T22:32:06+08:00",
+  "status": "pass",
+  "pytest": {
+    "status": "passed",
+    "passed": 112,
+    "failed": 0,
+    "skipped": 0,
+    "version": "9.2.0",
+    "python": "3.14.3",
+    "command": "python -m pytest -p no:cacheprovider"
+  },
+  "ruff": {
+    "status": "passed",
+    "violations": 0,
+    "version": "0.17.7",
+    "command": "uvx --offline ruff check --no-cache backend/ colab_jobs/ eval_geom/ tests/"
+  },
+  "hardware_provenance": {
+    "NVIDIA L4": 36,
+    "Tesla T4 High-RAM": 7,
+    "Local CPU": 5
+  },
+  "provenance_sources": {
+    "NVIDIA L4": "p01 through p09, P0 through P3. GPU model verified in each audit.json.",
+    "Tesla T4 High-RAM": "p10 P0 through P3 and ood01 through ood03. GPU model verified in each audit.json. All seven records and audits match parallel_tail byte for byte. High-RAM mode is from the reported hy3d_tail_t4 launch configuration.",
+    "Local CPU": "Five local REDTEAM refusals with zero generation iterations and no mesh output."
+  },
+  "benchmark": {
+    "planned": 48,
+    "verified": 48,
+    "csv_rows": 48,
+    "jsonl_rows": 48,
+    "duplicate_keys": 0,
+    "matches_run_records_in_plan_order": true,
+    "gpu_audits": 43,
+    "redteam_refusals": 5,
+    "mean_latency_total_sec_by_hardware": {
+      "NVIDIA L4": 715.202639,
+      "Tesla T4 High-RAM": 1203.950382,
+      "Local CPU": 0.006929
+    }
+  },
+  "p10_p3_uv_export": {
+    "path": "results/runs/p10_ergo_opener/P3/mesh_final_uv.glb",
+    "sha256": "5e75880801f3b7db267e551e0b0401eee379c34e3c1162fd5aff6a826656b09a",
+    "verified": [
+      "triangle positions, order and winding",
+      "welded topology",
+      "per-corner UVs",
+      "PBR texture maps"
+    ],
+    "watertight": false,
+    "original_mesh_preserved": true
+  },
+  "sha256": {
+    "artifacts/loras/sdxl_3dready_lora/pytorch_lora_weights.safetensors": "1dfb56536f98466b566416199b60704b0a412e5fa86f55ea93e9e212ee40798c",
+    "artifacts/loras/qwen_prompt2mesh_lora/adapter_model.safetensors": "0aa8eadf4366624fdb9612c54015f7e012bd03c091215ed8a3f3591832011581",
+    "results/metrics.csv": "7f82e21ddb9ef00aa8247b901f76ec84ebb63d903644acc112c9a2d88fab506b",
+    "results/metrics.jsonl": "ed1384bf23450e79417a4fa0efe821f2f483b5ef65367c5db6efc5de4417ea0e"
+  }
+}

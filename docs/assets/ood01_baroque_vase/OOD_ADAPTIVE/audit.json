@@ -1,0 +1,63 @@
+{
+  "product_id": "ood01_baroque_vase",
+  "pipeline_id": "OOD_ADAPTIVE",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19990,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 24,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 18,
+    "volume": 2.416826868230458,
+    "bbox_extents": [
+      1.9868239760398865,
+      1.7738409638404846,
+      1.8795989751815796
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The vase maintains a consistent form across all views, with no visible defects. The back is not flattened or hollowed out, and there are no Janus duplications or surface noise issues."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2847416367481922,
+    "multiview_mean": 0.2505576333012308,
+    "front_back_consistency": 0.9752962218693422
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "restored_uv",
+  "render_visual_kind": "texture",
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.4313163757324219,
+  "source_foreground_fraction": 0.5254745483398438,
+  "components_dropped": 1,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 2.337477510000099,
+  "latency_3d_sec": 380.0437036689982,
+  "latency_2d_sec": 25.504127251999307,
+  "gpu_name": "NVIDIA L4",
+  "correction_mode": "live_qwen_lora_correction",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "d81497cbe708acda6673183c5977d0ebacc2136cdc352a40da0f438a4d1229c1",
+  "controller_input": "results/runs/ood01_baroque_vase/OOD/spec.json",
+  "controller_mode": "live_qwen_lora_correction"
+}

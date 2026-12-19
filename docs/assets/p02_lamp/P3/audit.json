@@ -1,0 +1,52 @@
+{
+  "product_id": "p02_lamp",
+  "pipeline_id": "P3",
+  "iteration": 2,
+  "geometry": {
+    "vertex_count": 19945,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 20,
+    "boundary_edges": 0,
+    "connected_components": 4,
+    "euler_number": -34,
+    "volume": 0.06171475026609691,
+    "bbox_extents": [
+      1.9942580461502075,
+      1.0372969508171082,
+      1.6091989874839783
+    ],
+    "is_watertight_repaired": false,
+    "base_stability_ok": false
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 3.5,
+    "front_fidelity": 4.5,
+    "back_consistency": 2.5,
+    "material_cleanliness": 4.0,
+    "structural_plausibility": 3.5,
+    "defects_detected": [
+      "back_collapse"
+    ],
+    "critique_summary": "The rear view exhibits significant flattening and under-extrusion compared to the front and side views, which impairs the overall plausibility of the product."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.2832644848631023,
+    "multiview_mean": 0.2452652731944859,
+    "front_back_consistency": 0.9174735614483325
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "passed": false,
+  "recommended_actions": [
+    "Increase the octree resolution to 512 to address the back collapse issue.",
+    "Refine the prompt to ensure the rear enclosure is fully enclosed and detailed."
+  ],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "latency_3d_sec": 384.90541280399975,
+  "latency_2d_sec": 25.86819313199976,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359
+}

@@ -1,0 +1,76 @@
+# Python & environment
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# OS, Office & editor clutter
+.DS_Store
+Thumbs.db
+~$*
+*.bak
+*.log
+
+# Local configuration, internal documents and staging
+private_config/
+review/
+submission/
+private-source/
+public-candidate/
+tasks/
+report/
+*_HANDOFF.md
+scripts/*send*.ps1
+*.doc
+*.docx
+*.pdf
+analysis/*report*.py
+analysis/*snapshot*.json
+tests/*typeset*.py
+tests/*compliance*.py
+tests/ft-*/
+
+# Private session notebooks, status probes & temporary caches
+artifacts/loras/*session*.ipynb
+artifacts/loras/tmp*/
+artifacts/loras/*.backup-*/
+artifacts/loras/*.partial-*/
+artifacts/loras/*.epoch-*/
+results/*session*.ipynb
+results/*_probe.json
+results/*_status_*.json
+results/parallel_tail/
+results/final_pdf_qa/
+# Generated offline refusal dry run. Public tests build their own fixtures.
+results/phase3_preflight/
+results/p3plus/l4_shard/
+results/p3plus/t4_shard/
+results/p3plus/preflight/
+results/p3plus/upload-*/
+results/uv_previews/
+results/style_eval/blind_bundle/
+results/style_eval/blind_bundle.zip
+
+# PEFT writes a placeholder card beside the real adapter metadata.
+/artifacts/loras/qwen_prompt2mesh_lora/README.md
+
+# Heavy model checkpoints & archives (kept local only)
+*.zip
+*.safetensors
+*.onnx
+*.ckpt
+*.bin
+*.pt
+*.pth
+
+# Raw intermediate benchmark workdirs (curated public assets live in docs/assets/)
+results/runs/
+results/p3plus/runs/
+results/smoke_test/
+
+# Public docs/ assets are tracked by default. Never override the exclusions above.

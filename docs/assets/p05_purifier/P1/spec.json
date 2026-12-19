@@ -1,0 +1,40 @@
+{
+  "product_id": "p05_purifier",
+  "raw_prompt": "cylindrical smart tabletop air purifier",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The requested cylindrical smart tabletop air purifier does not pose any physical safety risks."
+  },
+  "structural_plan": {
+    "silhouette": "A cylindrical smart tabletop air purifier with a sleek, modern design featuring a central filter chamber and LED display panel on the front.",
+    "proportions": "W:D:H = 1.6 : 1.0 : 1.1, approximate dimensions: 180mm × 95mm × 110mm, with visible wall thickness of R4mm and chamfered edges.",
+    "support_base": "The purifier has a flat, level base with a recessed circular silicone foot ring to ensure stable resting and proper center-of-mass alignment.",
+    "key_components": [
+      "A central cylindrical filter chamber with a recessed LED display panel on the front for status indicators and controls.",
+      "Side panels with a subtle chamfer and integrated ventilation slots for airflow management, ensuring a clean enclosed rear structure.",
+      "A flat chamfered underside to provide a wide resting base and maintain a low center of gravity."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "bead-blasted aluminum",
+    "secondary_material": "natural oak",
+    "color_palette": [
+      "matte warm alabaster",
+      "natural walnut brown"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of cylindrical smart tabletop air purifier, matte warm alabaster and natural walnut brown, central filter chamber with LED display panel, side panels with ventilation slots, flat chamfered base, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1005
+  }
+}

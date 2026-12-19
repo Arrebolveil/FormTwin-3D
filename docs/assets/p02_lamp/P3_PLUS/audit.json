@@ -1,0 +1,62 @@
+{
+  "product_id": "p02_lamp",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19984,
+    "face_count": 40000,
+    "is_watertight_raw": true,
+    "non_manifold_edges": 0,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": -16,
+    "volume": 0.06591153059530587,
+    "bbox_extents": [
+      0.6360729932785034,
+      1.9950270056724548,
+      1.5464569926261902
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp geometry with proper proportions and material assignment. The back view maintains consistency with the front, ensuring no back collapse or Janus multiface issues. The left, right, top, and bottom views exhibit clean symmetry and coherent thickness, with no floating parts or surface noise detected."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.29750087749077514,
+    "multiview_mean": 0.20091207551383305,
+    "front_back_consistency": 0.9791408005968728
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "original_uv",
+  "render_visual_kind": "texture",
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.09743022918701172,
+  "source_foreground_fraction": 0.1157979965209961,
+  "components_dropped": 0,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 2.6432809140001154,
+  "latency_3d_sec": 361.78250080700013,
+  "latency_2d_sec": 25.719625047999898,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "dc5df9c6b4506620bf19ba73cf74c24c976e84f9adc0fc4e2d8e2229ced58baf",
+  "controller_input": "results/runs/p02_lamp/P3/iteration_1/spec.json",
+  "controller_mode": "verified_initial_spec"
+}

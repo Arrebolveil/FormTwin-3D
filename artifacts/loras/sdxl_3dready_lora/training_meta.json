@@ -1,0 +1,120 @@
+{
+  "name": "IndDesign-3DReady-SDXL-LoRA",
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "vae": "madebyollin/sdxl-vae-fp16-fix",
+  "gpu_name": "NVIDIA L4",
+  "precision": "bf16",
+  "seed": 1701,
+  "peak_vram_gb": 5.399280071258545,
+  "resolution": 768,
+  "sample_count": 24,
+  "trigger": "ft3d_studio",
+  "rank": 16,
+  "lora_alpha": 16,
+  "target_modules": [
+    "to_k",
+    "to_q",
+    "to_v",
+    "to_out.0"
+  ],
+  "learning_rate": 0.0001,
+  "batch_size": 1,
+  "grad_accum": 4,
+  "steps": 240,
+  "optimizer": "AdamW8bit",
+  "scheduler": "cosine",
+  "noise_offset": 0.05,
+  "validation_scale": 0.85,
+  "border_whiteness": {
+    "border_fraction": 0.05,
+    "samples": [
+      {
+        "product": "ribbed silver suitcase",
+        "seed": 1701,
+        "before_rgb": [
+          193.56560021629417,
+          192.99806236481615,
+          192.20376712328766
+        ],
+        "after_rgb": [
+          245.94129416005768,
+          246.27073720259554,
+          245.81111211247296
+        ],
+        "delta_rgb": [
+          52.37569394376351,
+          53.27267483777939,
+          53.60734498918529
+        ],
+        "mean_delta": 53.08523792357607
+      },
+      {
+        "product": "compact white sewing machine",
+        "seed": 1702,
+        "before_rgb": [
+          179.79771088680604,
+          159.18074981975488,
+          138.620043258832
+        ],
+        "after_rgb": [
+          218.43844628695024,
+          218.59290735400145,
+          216.88104722422494
+        ],
+        "delta_rgb": [
+          38.640735400144195,
+          59.412157534246575,
+          78.26100396539294
+        ],
+        "mean_delta": 58.77129896659457
+      },
+      {
+        "product": "orange manual citrus press",
+        "seed": 1703,
+        "before_rgb": [
+          183.83189437635184,
+          183.29827865897622,
+          182.0242970439798
+        ],
+        "after_rgb": [
+          232.51985400144196,
+          232.778758111031,
+          231.26230173035327
+        ],
+        "delta_rgb": [
+          48.687959625090116,
+          49.480479452054794,
+          49.23800468637347
+        ],
+        "mean_delta": 49.135481254506125
+      },
+      {
+        "product": "green camping lantern",
+        "seed": 1704,
+        "before_rgb": [
+          198.48883381398701,
+          198.21023792357607,
+          197.03066870944485
+        ],
+        "after_rgb": [
+          221.67101658255228,
+          221.78722963229993,
+          220.7311463590483
+        ],
+        "delta_rgb": [
+          23.18218276856527,
+          23.576991708723853,
+          23.700477649603442
+        ],
+        "mean_delta": 23.486550708964188
+      }
+    ],
+    "mean_before": 183.27084534967557,
+    "mean_after": 229.3904875630858,
+    "mean_delta": 46.11964221341024
+  },
+  "final_loss": 0.12252452922984958,
+  "training_sec": 1139.9007906780002,
+  "total_sec": 1347.270236672,
+  "adapter_bytes": 93065304
+}

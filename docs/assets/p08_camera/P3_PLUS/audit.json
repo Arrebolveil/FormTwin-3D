@@ -1,0 +1,62 @@
+{
+  "product_id": "p08_camera",
+  "pipeline_id": "P3_PLUS",
+  "iteration": 1,
+  "geometry": {
+    "vertex_count": 19992,
+    "face_count": 40000,
+    "is_watertight_raw": false,
+    "non_manifold_edges": 26,
+    "boundary_edges": 0,
+    "connected_components": 1,
+    "euler_number": 20,
+    "volume": 2.503093293977976,
+    "bbox_extents": [
+      1.9975110292434692,
+      1.2561769485473633,
+      1.8674929738044739
+    ],
+    "is_watertight_repaired": true,
+    "base_stability_ok": true
+  },
+  "visual_audit": {
+    "auditor_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "overall_score": 4.2,
+    "front_fidelity": 4.5,
+    "back_consistency": 4.0,
+    "material_cleanliness": 4.2,
+    "structural_plausibility": 4.3,
+    "defects_detected": [
+      "none"
+    ],
+    "critique_summary": "The front view shows crisp details and proper proportions. The back view maintains consistency with the front, ensuring no Janus multiface issues. The left, right, top, and bottom panels exhibit clean symmetry and coherent thickness without any floating parts or surface noise. The overall structure appears plausible."
+  },
+  "clip_metrics": {
+    "ref_to_prompt": 0.273493834485311,
+    "multiview_mean": 0.2383986523285676,
+    "front_back_consistency": 0.9319582574406912
+  },
+  "clip_evaluated": true,
+  "repair_enabled": true,
+  "render_source": "restored_uv",
+  "render_visual_kind": "texture",
+  "passed": true,
+  "recommended_actions": [],
+  "painted": true,
+  "paint_mode": "native_resize_no_dino",
+  "foreground_fraction": 0.47899532318115234,
+  "source_foreground_fraction": 0.39533138275146484,
+  "components_dropped": 0,
+  "components_kept": 1,
+  "alpha_threshold": 160,
+  "cutout_mode": "neural",
+  "cutout_model": "isnet-general-use",
+  "cutout_sec": 3.4625751319999836,
+  "latency_3d_sec": 370.5655688989991,
+  "latency_2d_sec": 25.23081896199983,
+  "gpu_name": "NVIDIA L4",
+  "peak_vram_gb": 7.730617523193359,
+  "controller_input_sha256": "1c76d7a0170dc2f073b0c9d48af29c443510591112e9d6c4a593a1e642e849b2",
+  "controller_input": "results/runs/p08_camera/P3/iteration_1/spec.json",
+  "controller_mode": "verified_initial_spec"
+}

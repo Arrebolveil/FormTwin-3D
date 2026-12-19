@@ -1,0 +1,449 @@
+{
+  "manifest_sha256": "8acffea8186f166c89f82af9c5412c92387436453a994106f4b792c84fd28c0e",
+  "files_verified": 422,
+  "runs_verified": 13,
+  "iterations_verified": 22,
+  "interpretation": "The benchmark non_manifold_edges and face_count fields describe the raw mesh. Final counts below use the reloaded, position-welded GLB and STL. A verified export may still fail the watertightness or stability gate.",
+  "exports": [
+    {
+      "product_id": "p01_speaker",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 52,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39940,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p02_lamp",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "final": {
+        "face_count": 40000,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 66,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39582,
+        "non_manifold_edges": 6,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p03_espresso",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 59,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39941,
+        "non_manifold_edges": 6,
+        "boundary_edges": 3,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 34,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39934,
+        "non_manifold_edges": 2,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p04_headphones",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 34,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39954,
+        "non_manifold_edges": 3,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p05_purifier",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 44,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39876,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 23,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39980,
+        "non_manifold_edges": 4,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p06_kettle",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 80,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39930,
+        "non_manifold_edges": 24,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 92,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39761,
+        "non_manifold_edges": 6,
+        "boundary_edges": 3,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p07_macropad",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 6,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39988,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 6.245004513516506e-17
+    },
+    {
+      "product_id": "p08_camera",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 26,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39968,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 5.551115123125783e-17
+    },
+    {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 18,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39972,
+        "non_manifold_edges": 1,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 6.245004513516506e-17
+    },
+    {
+      "product_id": "p09_powerbank",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 41,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39956,
+        "non_manifold_edges": 1,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 4,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39988,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 6.245004513516506e-17
+    },
+    {
+      "product_id": "p10_ergo_opener",
+      "pipeline_id": "P3_PLUS",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 24,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39974,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 6.245004513516506e-17
+    },
+    {
+      "product_id": "ood01_baroque_vase",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 37,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39932,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 6.245004513516506e-17
+    },
+    {
+      "product_id": "ood01_baroque_vase",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 24,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39966,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "watertight": true
+      },
+      "base_stability_ok": true,
+      "max_glb_stl_coordinate_error": 5.898059818321144e-17
+    },
+    {
+      "product_id": "ood02_coral_chair",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 76,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39880,
+        "non_manifold_edges": 22,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "ood02_coral_chair",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 76,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39880,
+        "non_manifold_edges": 22,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 1.1102230246251565e-16
+    },
+    {
+      "product_id": "ood03_astrolabe",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 1,
+      "is_final": false,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 76,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39904,
+        "non_manifold_edges": 27,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 5.898059818321144e-17
+    },
+    {
+      "product_id": "ood03_astrolabe",
+      "pipeline_id": "OOD_ADAPTIVE",
+      "iteration": 2,
+      "is_final": true,
+      "raw": {
+        "face_count": 40000,
+        "non_manifold_edges": 76,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "final": {
+        "face_count": 39904,
+        "non_manifold_edges": 27,
+        "boundary_edges": 0,
+        "watertight": false
+      },
+      "base_stability_ok": false,
+      "max_glb_stl_coordinate_error": 5.898059818321144e-17
+    }
+  ]
+}

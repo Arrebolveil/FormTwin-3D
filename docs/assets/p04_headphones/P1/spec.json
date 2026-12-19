@@ -1,0 +1,40 @@
+{
+  "product_id": "p04_headphones",
+  "raw_prompt": "ergonomic over-ear aluminum headphones",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The request for ergonomic over-ear aluminum headphones does not describe a physical hazard."
+  },
+  "structural_plan": {
+    "silhouette": "Ergonomic over-ear headphones with a sleek aluminum finish, featuring a continuous solid housing and a flat, level resting base.",
+    "proportions": "W:D:H = 1.5 : 1.0 : 1.2, approximate dimensions: 150mm × 90mm × 100mm, wall thickness: R4mm.",
+    "support_base": "A recessed circular silicone foot ring with a diameter of 70mm, ensuring the vertical center of mass is fully enclosed within the resting base.",
+    "key_components": [
+      "Headband with ergonomic padding and adjustable metal hinges connecting to the earcups",
+      "Earcups with soft silicone covers and recessed controls for volume and playback",
+      "Enclosed rear housing with a flush recessed USB-C port bay and continuous perimeter chamfer"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "anodized aluminum",
+    "secondary_material": "soft-touch elastomer",
+    "color_palette": [
+      "matte warm alabaster",
+      "natural walnut brown"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of ergonomic over-ear headphones, anodized aluminum and soft-touch elastomer, headband with ergonomic padding and adjustable metal hinges, earcups with soft silicone covers and recessed controls, enclosed rear housing with flush recessed USB-C port bay, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1004
+  }
+}

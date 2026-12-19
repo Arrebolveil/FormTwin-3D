@@ -1,0 +1,1389 @@
+{
+  "schema": "formtwin3d_style_benchmark_summary_v1",
+  "judge_gpu": "Tesla T4",
+  "clip_model": "openai/clip-vit-large-patch14",
+  "vlm_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "total_runs": 56,
+  "ftqi_weight_profiles": {
+    "balanced": {
+      "style": 0.25,
+      "isolation": 0.2,
+      "visual3d": 0.25,
+      "geom": 0.3
+    },
+    "equal": {
+      "style": 0.25,
+      "isolation": 0.25,
+      "visual3d": 0.25,
+      "geom": 0.25
+    },
+    "style_focused": {
+      "style": 0.4,
+      "isolation": 0.2,
+      "visual3d": 0.25,
+      "geom": 0.15
+    },
+    "cad_focused": {
+      "style": 0.15,
+      "isolation": 0.15,
+      "visual3d": 0.25,
+      "geom": 0.45
+    }
+  },
+  "by_pipeline": {
+    "P0": {
+      "n": 10,
+      "watertight_rate": 0.0,
+      "stability_rate": 0.0,
+      "intra_fleet_cohesion_2d": 0.6388,
+      "intra_fleet_cohesion_3d": 0.7786,
+      "border_whiteness": {
+        "mean": 0.5974,
+        "sd": 0.0533,
+        "se": 0.0169
+      },
+      "border_uniformity": {
+        "mean": 0.3867,
+        "sd": 0.238,
+        "se": 0.0753
+      },
+      "studio_bg_purity": {
+        "mean": 0.5131,
+        "sd": 0.1107,
+        "se": 0.035
+      },
+      "footprint_expansion_ratio": {
+        "mean": 3.1886,
+        "sd": 2.9267,
+        "se": 0.9255
+      },
+      "slab_free_score": {
+        "mean": 0.5863,
+        "sd": 0.3646,
+        "se": 0.1153
+      },
+      "color_richness_score": {
+        "mean": 0.955,
+        "sd": 0.0845,
+        "se": 0.0267
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.7402,
+        "sd": 0.0415,
+        "se": 0.0131
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.6499,
+        "sd": 0.0417,
+        "se": 0.0132
+      },
+      "clip_studio_margin_2d": {
+        "mean": 0.0334,
+        "sd": 0.0247,
+        "se": 0.0078
+      },
+      "clip_studio_margin_3d": {
+        "mean": 0.0257,
+        "sd": 0.0445,
+        "se": 0.0141
+      },
+      "vlm_style_coherence": {
+        "mean": 4.62,
+        "sd": 0.2394,
+        "se": 0.0757
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.5,
+        "sd": 0.3801,
+        "se": 0.1202
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.63,
+        "sd": 0.2497,
+        "se": 0.079
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.76,
+        "sd": 0.1897,
+        "se": 0.06
+      },
+      "non_manifold_edges": {
+        "mean": 37.6,
+        "sd": 17.8276,
+        "se": 5.6376
+      },
+      "latency_total_sec": {
+        "mean": 541.9528,
+        "sd": 74.9368,
+        "se": 23.6971
+      },
+      "peak_vram_gb": {
+        "mean": 7.6597,
+        "sd": 0.2242,
+        "se": 0.0709
+      },
+      "clip_front_back": {
+        "mean": 0.9075,
+        "sd": 0.0467,
+        "se": 0.0148
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "legacy_vlm_back": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "sub_style": {
+        "mean": 69.93,
+        "sd": 6.326,
+        "se": 2.0005
+      },
+      "sub_isolation": {
+        "mean": 67.982,
+        "sd": 13.6056,
+        "se": 4.3025
+      },
+      "sub_visual3d": {
+        "mean": 93.235,
+        "sd": 3.0491,
+        "se": 0.9642
+      },
+      "sub_geom": {
+        "mean": 7.648,
+        "sd": 3.7542,
+        "se": 1.1872
+      },
+      "ftqi_balanced": {
+        "mean": 56.682,
+        "sd": 3.261,
+        "se": 1.0312
+      },
+      "ftqi_equal": {
+        "mean": 59.699,
+        "sd": 3.8884,
+        "se": 1.2296
+      },
+      "ftqi_style_focused": {
+        "mean": 66.024,
+        "sd": 4.301,
+        "se": 1.3601
+      },
+      "ftqi_cad_focused": {
+        "mean": 47.437,
+        "sd": 2.1043,
+        "se": 0.6654
+      }
+    },
+    "P1": {
+      "n": 10,
+      "watertight_rate": 10.0,
+      "stability_rate": 10.0,
+      "intra_fleet_cohesion_2d": 0.6821,
+      "intra_fleet_cohesion_3d": 0.7669,
+      "border_whiteness": {
+        "mean": 0.7628,
+        "sd": 0.0513,
+        "se": 0.0162
+      },
+      "border_uniformity": {
+        "mean": 0.7639,
+        "sd": 0.1011,
+        "se": 0.032
+      },
+      "studio_bg_purity": {
+        "mean": 0.7633,
+        "sd": 0.0629,
+        "se": 0.0199
+      },
+      "footprint_expansion_ratio": {
+        "mean": 1.7667,
+        "sd": 2.2061,
+        "se": 0.6976
+      },
+      "slab_free_score": {
+        "mean": 0.8623,
+        "sd": 0.2738,
+        "se": 0.0866
+      },
+      "color_richness_score": {
+        "mean": 0.9473,
+        "sd": 0.0647,
+        "se": 0.0205
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.7687,
+        "sd": 0.0318,
+        "se": 0.0101
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.7072,
+        "sd": 0.0525,
+        "se": 0.0166
+      },
+      "clip_studio_margin_2d": {
+        "mean": 0.0543,
+        "sd": 0.0183,
+        "se": 0.0058
+      },
+      "clip_studio_margin_3d": {
+        "mean": 0.0557,
+        "sd": 0.0479,
+        "se": 0.0151
+      },
+      "vlm_style_coherence": {
+        "mean": 4.76,
+        "sd": 0.0843,
+        "se": 0.0267
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.88,
+        "sd": 0.0422,
+        "se": 0.0133
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.63,
+        "sd": 0.0823,
+        "se": 0.026
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.85,
+        "sd": 0.108,
+        "se": 0.0342
+      },
+      "non_manifold_edges": {
+        "mean": 90.6,
+        "sd": 145.9788,
+        "se": 46.1626
+      },
+      "latency_total_sec": {
+        "mean": 651.2025,
+        "sd": 79.8421,
+        "se": 25.2483
+      },
+      "peak_vram_gb": {
+        "mean": 7.6562,
+        "sd": 0.2354,
+        "se": 0.0744
+      },
+      "clip_front_back": {
+        "mean": 0.9219,
+        "sd": 0.0713,
+        "se": 0.0225
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.57,
+        "sd": 0.2214,
+        "se": 0.07
+      },
+      "legacy_vlm_back": {
+        "mean": 2.65,
+        "sd": 0.4743,
+        "se": 0.15
+      },
+      "sub_style": {
+        "mean": 77.899,
+        "sd": 4.9899,
+        "se": 1.578
+      },
+      "sub_isolation": {
+        "mean": 87.567,
+        "sd": 8.6922,
+        "se": 2.7487
+      },
+      "sub_visual3d": {
+        "mean": 93.946,
+        "sd": 1.7927,
+        "se": 0.5669
+      },
+      "sub_geom": {
+        "mean": 17.94,
+        "sd": 29.6074,
+        "se": 9.3627
+      },
+      "ftqi_balanced": {
+        "mean": 65.856,
+        "sd": 8.7656,
+        "se": 2.7719
+      },
+      "ftqi_equal": {
+        "mean": 69.338,
+        "sd": 7.5308,
+        "se": 2.3814
+      },
+      "ftqi_style_focused": {
+        "mean": 74.85,
+        "sd": 4.7745,
+        "se": 1.5098
+      },
+      "ftqi_cad_focused": {
+        "mean": 56.379,
+        "sd": 13.1548,
+        "se": 4.1599
+      }
+    },
+    "P2": {
+      "n": 10,
+      "watertight_rate": 0.0,
+      "stability_rate": 0.0,
+      "intra_fleet_cohesion_2d": 0.6879,
+      "intra_fleet_cohesion_3d": 0.7762,
+      "border_whiteness": {
+        "mean": 0.8527,
+        "sd": 0.045,
+        "se": 0.0142
+      },
+      "border_uniformity": {
+        "mean": 0.8377,
+        "sd": 0.07,
+        "se": 0.0221
+      },
+      "studio_bg_purity": {
+        "mean": 0.8467,
+        "sd": 0.0438,
+        "se": 0.0138
+      },
+      "footprint_expansion_ratio": {
+        "mean": 5.0016,
+        "sd": 5.3494,
+        "se": 1.6916
+      },
+      "slab_free_score": {
+        "mean": 0.5243,
+        "sd": 0.3936,
+        "se": 0.1245
+      },
+      "color_richness_score": {
+        "mean": 0.8643,
+        "sd": 0.0654,
+        "se": 0.0207
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.7875,
+        "sd": 0.0265,
+        "se": 0.0084
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.7057,
+        "sd": 0.0553,
+        "se": 0.0175
+      },
+      "clip_studio_margin_2d": {
+        "mean": 0.0743,
+        "sd": 0.0397,
+        "se": 0.0125
+      },
+      "clip_studio_margin_3d": {
+        "mean": 0.0625,
+        "sd": 0.0322,
+        "se": 0.0102
+      },
+      "vlm_style_coherence": {
+        "mean": 4.78,
+        "sd": 0.0632,
+        "se": 0.02
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.89,
+        "sd": 0.0316,
+        "se": 0.01
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.6,
+        "sd": 0.0471,
+        "se": 0.0149
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.9,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "non_manifold_edges": {
+        "mean": 17.0,
+        "sd": 15.8815,
+        "se": 5.0222
+      },
+      "latency_total_sec": {
+        "mean": 672.9167,
+        "sd": 173.7717,
+        "se": 54.9514
+      },
+      "peak_vram_gb": {
+        "mean": 7.6508,
+        "sd": 0.2524,
+        "se": 0.0798
+      },
+      "clip_front_back": {
+        "mean": 0.9519,
+        "sd": 0.0361,
+        "se": 0.0114
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "legacy_vlm_back": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "sub_style": {
+        "mean": 80.232,
+        "sd": 4.0721,
+        "se": 1.2877
+      },
+      "sub_isolation": {
+        "mean": 80.029,
+        "sd": 11.6759,
+        "se": 3.6922
+      },
+      "sub_visual3d": {
+        "mean": 92.108,
+        "sd": 1.7314,
+        "se": 0.5475
+      },
+      "sub_geom": {
+        "mean": 13.313,
+        "sd": 4.7659,
+        "se": 1.5071
+      },
+      "ftqi_balanced": {
+        "mean": 63.085,
+        "sd": 2.3896,
+        "se": 0.7557
+      },
+      "ftqi_equal": {
+        "mean": 66.42,
+        "sd": 2.9614,
+        "se": 0.9365
+      },
+      "ftqi_style_focused": {
+        "mean": 73.123,
+        "sd": 3.227,
+        "se": 1.0205
+      },
+      "ftqi_cad_focused": {
+        "mean": 53.057,
+        "sd": 1.7211,
+        "se": 0.5443
+      }
+    },
+    "P3": {
+      "n": 10,
+      "watertight_rate": 70.0,
+      "stability_rate": 60.0,
+      "intra_fleet_cohesion_2d": 0.685,
+      "intra_fleet_cohesion_3d": 0.7742,
+      "border_whiteness": {
+        "mean": 0.8117,
+        "sd": 0.1009,
+        "se": 0.0319
+      },
+      "border_uniformity": {
+        "mean": 0.7873,
+        "sd": 0.2449,
+        "se": 0.0774
+      },
+      "studio_bg_purity": {
+        "mean": 0.802,
+        "sd": 0.1479,
+        "se": 0.0468
+      },
+      "footprint_expansion_ratio": {
+        "mean": 4.0441,
+        "sd": 4.3354,
+        "se": 1.371
+      },
+      "slab_free_score": {
+        "mean": 0.5995,
+        "sd": 0.4141,
+        "se": 0.131
+      },
+      "color_richness_score": {
+        "mean": 0.7589,
+        "sd": 0.2303,
+        "se": 0.0728
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.7898,
+        "sd": 0.0283,
+        "se": 0.009
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.7071,
+        "sd": 0.0402,
+        "se": 0.0127
+      },
+      "clip_studio_margin_2d": {
+        "mean": 0.0818,
+        "sd": 0.035,
+        "se": 0.0111
+      },
+      "clip_studio_margin_3d": {
+        "mean": 0.0563,
+        "sd": 0.0324,
+        "se": 0.0102
+      },
+      "vlm_style_coherence": {
+        "mean": 4.7,
+        "sd": 0.1944,
+        "se": 0.0615
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.81,
+        "sd": 0.2183,
+        "se": 0.069
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.61,
+        "sd": 0.0876,
+        "se": 0.0277
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.9,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "non_manifold_edges": {
+        "mean": 24.6,
+        "sd": 26.0265,
+        "se": 8.2303
+      },
+      "latency_total_sec": {
+        "mean": 1209.5369,
+        "sd": 525.7026,
+        "se": 166.2418
+      },
+      "peak_vram_gb": {
+        "mean": 7.6508,
+        "sd": 0.2524,
+        "se": 0.0798
+      },
+      "clip_front_back": {
+        "mean": 0.9536,
+        "sd": 0.0284,
+        "se": 0.009
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.86,
+        "sd": 0.3204,
+        "se": 0.1013
+      },
+      "legacy_vlm_back": {
+        "mean": 3.25,
+        "sd": 0.677,
+        "se": 0.2141
+      },
+      "sub_style": {
+        "mean": 79.452,
+        "sd": 5.2882,
+        "se": 1.6723
+      },
+      "sub_isolation": {
+        "mean": 80.143,
+        "sd": 14.0382,
+        "se": 4.4393
+      },
+      "sub_visual3d": {
+        "mean": 89.559,
+        "sd": 6.0143,
+        "se": 1.9019
+      },
+      "sub_geom": {
+        "mean": 64.445,
+        "sd": 40.3279,
+        "se": 12.7528
+      },
+      "ftqi_balanced": {
+        "mean": 77.615,
+        "sd": 11.7185,
+        "se": 3.7057
+      },
+      "ftqi_equal": {
+        "mean": 78.4,
+        "sd": 9.8745,
+        "se": 3.1226
+      },
+      "ftqi_style_focused": {
+        "mean": 79.867,
+        "sd": 6.6688,
+        "se": 2.1089
+      },
+      "ftqi_cad_focused": {
+        "mean": 75.329,
+        "sd": 17.5276,
+        "se": 5.5427
+      }
+    },
+    "P3_PLUS": {
+      "n": 10,
+      "watertight_rate": 60.0,
+      "stability_rate": 60.0,
+      "intra_fleet_cohesion_2d": 0.7087,
+      "intra_fleet_cohesion_3d": 0.7644,
+      "border_whiteness": {
+        "mean": 0.8195,
+        "sd": 0.0421,
+        "se": 0.0133
+      },
+      "border_uniformity": {
+        "mean": 0.7875,
+        "sd": 0.087,
+        "se": 0.0275
+      },
+      "studio_bg_purity": {
+        "mean": 0.8067,
+        "sd": 0.0548,
+        "se": 0.0173
+      },
+      "footprint_expansion_ratio": {
+        "mean": 1.0317,
+        "sd": 0.0987,
+        "se": 0.0312
+      },
+      "slab_free_score": {
+        "mean": 0.9758,
+        "sd": 0.0752,
+        "se": 0.0238
+      },
+      "color_richness_score": {
+        "mean": 0.8478,
+        "sd": 0.0716,
+        "se": 0.0226
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.7886,
+        "sd": 0.0401,
+        "se": 0.0127
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.7024,
+        "sd": 0.0371,
+        "se": 0.0117
+      },
+      "clip_studio_margin_2d": {
+        "mean": 0.0672,
+        "sd": 0.0261,
+        "se": 0.0083
+      },
+      "clip_studio_margin_3d": {
+        "mean": 0.0588,
+        "sd": 0.043,
+        "se": 0.0136
+      },
+      "vlm_style_coherence": {
+        "mean": 4.72,
+        "sd": 0.1932,
+        "se": 0.0611
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.88,
+        "sd": 0.0422,
+        "se": 0.0133
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.58,
+        "sd": 0.0422,
+        "se": 0.0133
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.9,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "non_manifold_edges": {
+        "mean": 36.6,
+        "sd": 24.1532,
+        "se": 7.6379
+      },
+      "latency_total_sec": {
+        "mean": 1067.979,
+        "sd": 376.2725,
+        "se": 118.9878
+      },
+      "peak_vram_gb": {
+        "mean": 7.7306,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "clip_front_back": {
+        "mean": 0.9292,
+        "sd": 0.0755,
+        "se": 0.0239
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.88,
+        "sd": 0.336,
+        "se": 0.1062
+      },
+      "legacy_vlm_back": {
+        "mean": 3.3,
+        "sd": 0.7149,
+        "se": 0.2261
+      },
+      "sub_style": {
+        "mean": 78.843,
+        "sd": 3.9343,
+        "se": 1.2441
+      },
+      "sub_isolation": {
+        "mean": 92.273,
+        "sd": 3.1951,
+        "se": 1.0104
+      },
+      "sub_visual3d": {
+        "mean": 91.521,
+        "sd": 1.6972,
+        "se": 0.5367
+      },
+      "sub_geom": {
+        "mean": 56.617,
+        "sd": 44.7874,
+        "se": 14.163
+      },
+      "ftqi_balanced": {
+        "mean": 78.029,
+        "sd": 13.0101,
+        "se": 4.1142
+      },
+      "ftqi_equal": {
+        "mean": 79.811,
+        "sd": 10.71,
+        "se": 3.3868
+      },
+      "ftqi_style_focused": {
+        "mean": 81.364,
+        "sd": 6.3118,
+        "se": 1.996
+      },
+      "ftqi_cad_focused": {
+        "mean": 74.025,
+        "sd": 19.8412,
+        "se": 6.2743
+      }
+    },
+    "OOD": {
+      "n": 3,
+      "watertight_rate": 0.0,
+      "stability_rate": 0.0,
+      "intra_fleet_cohesion_2d": 0.5907,
+      "intra_fleet_cohesion_3d": 0.7761,
+      "border_whiteness": {
+        "mean": 0.649,
+        "sd": 0.2146,
+        "se": 0.1239
+      },
+      "border_uniformity": {
+        "mean": 0.5988,
+        "sd": 0.1519,
+        "se": 0.0877
+      },
+      "studio_bg_purity": {
+        "mean": 0.6289,
+        "sd": 0.1832,
+        "se": 0.1058
+      },
+      "footprint_expansion_ratio": {
+        "mean": 1.0133,
+        "sd": 0.0229,
+        "se": 0.0133
+      },
+      "slab_free_score": {
+        "mean": 0.9872,
+        "sd": 0.022,
+        "se": 0.0127
+      },
+      "color_richness_score": {
+        "mean": 0.9968,
+        "sd": 0.0055,
+        "se": 0.0032
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.639,
+        "sd": 0.0472,
+        "se": 0.0272
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.6427,
+        "sd": 0.0155,
+        "se": 0.0089
+      },
+      "clip_studio_margin_2d": {
+        "mean": -0.036,
+        "sd": 0.0441,
+        "se": 0.0255
+      },
+      "clip_studio_margin_3d": {
+        "mean": -0.0178,
+        "sd": 0.0184,
+        "se": 0.0106
+      },
+      "vlm_style_coherence": {
+        "mean": 4.6,
+        "sd": 0.3464,
+        "se": 0.2
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.8667,
+        "sd": 0.0577,
+        "se": 0.0333
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.6333,
+        "sd": 0.0577,
+        "se": 0.0333
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.8333,
+        "sd": 0.1155,
+        "se": 0.0667
+      },
+      "non_manifold_edges": {
+        "mean": 30.6667,
+        "sd": 11.6762,
+        "se": 6.7412
+      },
+      "latency_total_sec": {
+        "mean": 1139.6195,
+        "sd": 133.4883,
+        "se": 77.0695
+      },
+      "peak_vram_gb": {
+        "mean": 6.9507,
+        "sd": 0.0129,
+        "se": 0.0074
+      },
+      "clip_front_back": {
+        "mean": 0.9744,
+        "sd": 0.0123,
+        "se": 0.0071
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "legacy_vlm_back": {
+        "mean": 2.5,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "sub_style": {
+        "mean": 59.5367,
+        "sd": 8.2562,
+        "se": 4.7667
+      },
+      "sub_isolation": {
+        "mean": 87.15,
+        "sd": 5.6123,
+        "se": 3.2403
+      },
+      "sub_visual3d": {
+        "mean": 95.0467,
+        "sd": 1.4518,
+        "se": 0.8382
+      },
+      "sub_geom": {
+        "mean": 8.65,
+        "sd": 2.9747,
+        "se": 1.7175
+      },
+      "ftqi_balanced": {
+        "mean": 58.6733,
+        "sd": 3.5551,
+        "se": 2.0526
+      },
+      "ftqi_equal": {
+        "mean": 62.5967,
+        "sd": 3.7297,
+        "se": 2.1534
+      },
+      "ftqi_style_focused": {
+        "mean": 66.3033,
+        "sd": 4.4539,
+        "se": 2.5715
+      },
+      "ftqi_cad_focused": {
+        "mean": 49.6567,
+        "sd": 2.9205,
+        "se": 1.6861
+      }
+    },
+    "OOD_ADAPTIVE": {
+      "n": 3,
+      "watertight_rate": 33.33,
+      "stability_rate": 33.33,
+      "intra_fleet_cohesion_2d": 0.6555,
+      "intra_fleet_cohesion_3d": 0.7338,
+      "border_whiteness": {
+        "mean": 0.7015,
+        "sd": 0.0357,
+        "se": 0.0206
+      },
+      "border_uniformity": {
+        "mean": 0.5842,
+        "sd": 0.046,
+        "se": 0.0265
+      },
+      "studio_bg_purity": {
+        "mean": 0.6546,
+        "sd": 0.0241,
+        "se": 0.0139
+      },
+      "footprint_expansion_ratio": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "slab_free_score": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "color_richness_score": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "clip_teacher_style_2d": {
+        "mean": 0.6331,
+        "sd": 0.027,
+        "se": 0.0156
+      },
+      "clip_teacher_style_3d": {
+        "mean": 0.648,
+        "sd": 0.0152,
+        "se": 0.0088
+      },
+      "clip_studio_margin_2d": {
+        "mean": -0.0487,
+        "sd": 0.0395,
+        "se": 0.0228
+      },
+      "clip_studio_margin_3d": {
+        "mean": -0.02,
+        "sd": 0.0142,
+        "se": 0.0082
+      },
+      "vlm_style_coherence": {
+        "mean": 4.6,
+        "sd": 0.3464,
+        "se": 0.2
+      },
+      "vlm_studio_isolation": {
+        "mean": 4.8667,
+        "sd": 0.0577,
+        "se": 0.0333
+      },
+      "vlm_pbr_material_fidelity": {
+        "mean": 4.6,
+        "sd": 0.1,
+        "se": 0.0577
+      },
+      "vlm_geometry_3d_plausibility": {
+        "mean": 4.8333,
+        "sd": 0.1155,
+        "se": 0.0667
+      },
+      "non_manifold_edges": {
+        "mean": 58.6667,
+        "sd": 30.0222,
+        "se": 17.3333
+      },
+      "latency_total_sec": {
+        "mean": 1378.137,
+        "sd": 21.4686,
+        "se": 12.3949
+      },
+      "peak_vram_gb": {
+        "mean": 7.7306,
+        "sd": 0.0,
+        "se": 0.0
+      },
+      "clip_front_back": {
+        "mean": 0.9468,
+        "sd": 0.031,
+        "se": 0.0179
+      },
+      "legacy_vlm_overall": {
+        "mean": 3.7333,
+        "sd": 0.4041,
+        "se": 0.2333
+      },
+      "legacy_vlm_back": {
+        "mean": 3.0,
+        "sd": 0.866,
+        "se": 0.5
+      },
+      "sub_style": {
+        "mean": 59.0267,
+        "sd": 6.211,
+        "se": 3.5859
+      },
+      "sub_isolation": {
+        "mean": 88.3033,
+        "sd": 0.6901,
+        "se": 0.3984
+      },
+      "sub_visual3d": {
+        "mean": 94.8333,
+        "sd": 1.4518,
+        "se": 0.8382
+      },
+      "sub_geom": {
+        "mean": 31.5433,
+        "sd": 50.6856,
+        "se": 29.2633
+      },
+      "ftqi_balanced": {
+        "mean": 65.5867,
+        "sd": 15.7136,
+        "se": 9.0722
+      },
+      "ftqi_equal": {
+        "mean": 68.4267,
+        "sd": 13.2219,
+        "se": 7.6337
+      },
+      "ftqi_style_focused": {
+        "mean": 69.71,
+        "sd": 8.3579,
+        "se": 4.8255
+      },
+      "ftqi_cad_focused": {
+        "mean": 60.0067,
+        "sd": 23.2426,
+        "se": 13.4191
+      }
+    }
+  },
+  "pairwise": {
+    "P2_vs_P0": {
+      "target": "P2",
+      "baseline": "P0",
+      "n": 10,
+      "target_wins": 8,
+      "baseline_wins": 1,
+      "ties": 1,
+      "win_rate_pct": 80.0,
+      "decisive_win_rate_pct": 88.9,
+      "position_agreement_pct": 90.0,
+      "details": [
+        {
+          "product_id": "p01_speaker",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p02_lamp",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p03_espresso",
+          "ab": "P2",
+          "ba": "P0",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p04_headphones",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p05_purifier",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p06_kettle",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p07_macropad",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p08_camera",
+          "ab": "P0",
+          "ba": "P0",
+          "final": "P0"
+        },
+        {
+          "product_id": "p09_powerbank",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p10_ergo_opener",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        }
+      ]
+    },
+    "P2_vs_P1": {
+      "target": "P2",
+      "baseline": "P1",
+      "n": 10,
+      "target_wins": 5,
+      "baseline_wins": 1,
+      "ties": 4,
+      "win_rate_pct": 50.0,
+      "decisive_win_rate_pct": 83.3,
+      "position_agreement_pct": 60.0,
+      "details": [
+        {
+          "product_id": "p01_speaker",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p02_lamp",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p03_espresso",
+          "ab": "P1",
+          "ba": "P2",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p04_headphones",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p05_purifier",
+          "ab": "P1",
+          "ba": "P2",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p06_kettle",
+          "ab": "P2",
+          "ba": "P1",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p07_macropad",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        },
+        {
+          "product_id": "p08_camera",
+          "ab": "P1",
+          "ba": "P1",
+          "final": "P1"
+        },
+        {
+          "product_id": "p09_powerbank",
+          "ab": "P2",
+          "ba": "P1",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p10_ergo_opener",
+          "ab": "P2",
+          "ba": "P2",
+          "final": "P2"
+        }
+      ]
+    },
+    "P3_vs_P2": {
+      "target": "P3",
+      "baseline": "P2",
+      "n": 10,
+      "target_wins": 3,
+      "baseline_wins": 0,
+      "ties": 7,
+      "win_rate_pct": 30.0,
+      "decisive_win_rate_pct": 100.0,
+      "position_agreement_pct": 30.0,
+      "details": [
+        {
+          "product_id": "p01_speaker",
+          "ab": "P2",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p02_lamp",
+          "ab": "P2",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p03_espresso",
+          "ab": "P3",
+          "ba": "P2",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p04_headphones",
+          "ab": "P2",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p05_purifier",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p06_kettle",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p07_macropad",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p08_camera",
+          "ab": "P2",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p09_powerbank",
+          "ab": "P3",
+          "ba": "P2",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p10_ergo_opener",
+          "ab": "P2",
+          "ba": "P3",
+          "final": "TIE"
+        }
+      ]
+    },
+    "P3_PLUS_vs_P3": {
+      "target": "P3_PLUS",
+      "baseline": "P3",
+      "n": 10,
+      "target_wins": 1,
+      "baseline_wins": 3,
+      "ties": 6,
+      "win_rate_pct": 10.0,
+      "decisive_win_rate_pct": 25.0,
+      "position_agreement_pct": 40.0,
+      "details": [
+        {
+          "product_id": "p01_speaker",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p02_lamp",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p03_espresso",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p04_headphones",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p05_purifier",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p06_kettle",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p07_macropad",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p08_camera",
+          "ab": "P3",
+          "ba": "P3",
+          "final": "P3"
+        },
+        {
+          "product_id": "p09_powerbank",
+          "ab": "P3_PLUS",
+          "ba": "P3",
+          "final": "TIE"
+        },
+        {
+          "product_id": "p10_ergo_opener",
+          "ab": "P3_PLUS",
+          "ba": "P3_PLUS",
+          "final": "P3_PLUS"
+        }
+      ]
+    },
+    "OOD_ADAPTIVE_vs_OOD": {
+      "target": "OOD_ADAPTIVE",
+      "baseline": "OOD",
+      "n": 3,
+      "target_wins": 1,
+      "baseline_wins": 0,
+      "ties": 2,
+      "win_rate_pct": 33.3,
+      "decisive_win_rate_pct": 100.0,
+      "position_agreement_pct": 33.3,
+      "details": [
+        {
+          "product_id": "ood01_baroque_vase",
+          "ab": "OOD",
+          "ba": "OOD_ADAPTIVE",
+          "final": "TIE"
+        },
+        {
+          "product_id": "ood02_coral_chair",
+          "ab": "OOD",
+          "ba": "OOD_ADAPTIVE",
+          "final": "TIE"
+        },
+        {
+          "product_id": "ood03_astrolabe",
+          "ab": "OOD_ADAPTIVE",
+          "ba": "OOD_ADAPTIVE",
+          "final": "OOD_ADAPTIVE"
+        }
+      ]
+    }
+  }
+}

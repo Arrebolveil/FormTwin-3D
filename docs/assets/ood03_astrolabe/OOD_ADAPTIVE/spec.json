@@ -1,0 +1,44 @@
+{
+  "product_id": "ood03_astrolabe",
+  "raw_prompt": "intricate antique steampunk engraved brass celestial astrolabe",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate horological instrument product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Classical circular concave-cup astrolabe with scalloped outer limb, central graduated dial face, and solid cylindrical gnomon pillar; reinforced with a continuous solid rear housing to eliminate back-collapse.",
+    "proportions": "W:D:H = 1.0 : 1.0 : 0.85 (approx. 145mm diameter x 120mm depth x 100mm height), thick 8mm structural walls; simplified crisp smooth satin surfaces to eliminate marching-cubes chatter.",
+    "support_base": "Flat circular chamfered wooden-and-brass display plinth with flush circular recess.",
+    "key_components": [
+      "Thick-walled concave circular cup housing with scalloped outer rim and solid enclosed rear shell",
+      "Central circular matte dial face with subtle concentric graduation rings and four sculpted index posts",
+      "Sturdy cylindrical vertical gnomon rod seated firmly into the center cup cavity",
+      "Clean flat stable base plinth"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine-brushed matte charcoal anodized stainless steel",
+    "secondary_material": "Satin warm brushed copper accent ring and matte light-gray silicone",
+    "color_palette": [
+      "matte charcoal steel",
+      "warm brushed copper",
+      "matte light gray silicone"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio intricate antique steampunk engraved brass celestial astrolabe, isolated single object floating on pure solid #FFFFFF white background, shadowless diffused studio lighting, 3/4 view,  thick-walled concave circular cup housing with scalloped outer rim and solid enclosed rear shell, central circular matte dial face with subtle concentric graduation rings and four sculpted index posts, sturdy cylindrical vertical gnomon rod seated firmly into the center cup cavity, flat stable base plinth, solid continuous enclosed rear housing with no gaps, ultra-clean smooth satin matte architectural planes with crisp continuous edges, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, hanging string, glowing numbers, map lines, paper clutter, desk props, metal corrosion, rust spots, loose chains",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.15,
+    "seed": 2003,
+    "cutout_mode": "neural"
+  },
+  "correction_mode": "live_qwen_lora_correction"
+}

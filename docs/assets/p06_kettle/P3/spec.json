@@ -1,0 +1,42 @@
+{
+  "product_id": "p06_kettle",
+  "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate kitchenware product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Ergonomic sculpted teardrop gooseneck kettle with wide flat resting base, thick insulated side wall, and flush top lid; reinforced with a solid continuous rear support plane to eliminate back collapse.",
+    "proportions": "W:D:H = 0.85 : 1.05 : 1.45 (approx. 175mm x 210mm x 290mm), heavy stable tabletop silhouette; simplified crisp smooth satin surfaces with bold clean fillets to eliminate marching-cubes chatter.",
+    "support_base": "Wide flat circular matte silicone-bottom resting base keeping the tall vessel rock-steady; solid continuous rear support plate preventing any rear flattening.",
+    "key_components": [
+      "Thick-walled cylindrical matte outer insulation shell with subtle horizontal parting groove",
+      "Flush machined aluminum top lid with small central air vent hole",
+      "Integrated ergonomic contoured pouring spout neck with solid finger-grip loop",
+      "Heavy flat weighted lower body"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine micro-textured matte porcelain ceramic",
+    "secondary_material": "Matte cobalt-blue glazed trim and satin stainless steel",
+    "color_palette": [
+      "matte muted clay ceramic",
+      "heathered stone gray",
+      "matte cobalt blue"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a ceramic gooseneck electric pour-over kettle, thick-walled cylindrical matte outer insulation shell with subtle horizontal parting groove, flush machined aluminum top lid with small central air vent hole, solid enclosed rear housing, flat stable base, ultra-clean smooth satin matte architectural planes with crisp continuous edges, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, power cord, glowing LED, coffee beans, loose tea leaves, water vapor, kitchen counter",
+  "hy3d_params": {
+    "num_inference_steps": 40,
+    "guidance_scale": 5.8,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 6006
+  }
+}

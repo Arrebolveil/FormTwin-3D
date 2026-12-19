@@ -1,0 +1,44 @@
+{
+  "product_id": "ood02_coral_chair",
+  "raw_prompt": "organic biomimetic branching sea-coral lounge chair",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate home furnishings product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Organic fluid S-curve reclining lounge chair with gently cascading arched armrests, wide plush seat cushion, and subtle tapered wooden legs; reinforced with a solid enclosed rear shell to eliminate rear collapse.",
+    "proportions": "W:D:H = 1.0 : 0.85 : 1.18 (approx. 740mm x 630mm x 890mm), continuous smooth fillets; reinforced with a solid enclosed rear shell to eliminate rear collapse.",
+    "support_base": "Four sturdy flat chamfered hardwood gliding rails under the seat deck and twin solid corner caster wheels.",
+    "key_components": [
+      "Gently arched solid wooden seat rail with deep contoured cushion",
+      "Two gracefully cascading arched armrests joined seamlessly at top",
+      "Wide plush rectangular seating cushion with generous rear bolster",
+      "Four solid flat gliding base rails and twin corner casters"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine micro-textured matte coral-pink recycled PET woven fabric over rigid molded core",
+    "secondary_material": "Matte warm alabaster ABS trim and soft-touch charcoal TPE grip",
+    "color_palette": [
+      "matte coral pink",
+      "warm alabaster",
+      "matte charcoal"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio organic biomimetic branching sea-coral lounge chair, isolated single object floating on pure solid #FFFFFF white background, shadowless diffused studio lighting, 3/4 view,  gently arched solid wooden seat rail with deep contoured cushion, two gracefully cascading arched armrests joined seamlessly at top, solid enclosed rear housing, flat stable base, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, glass glare, wet puddle, shallow seat pan, beach sand, ocean water",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.15,
+    "seed": 2002,
+    "cutout_mode": "neural"
+  },
+  "correction_mode": "live_qwen_lora_correction"
+}

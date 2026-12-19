@@ -1,0 +1,43 @@
+{
+  "product_id": "p01_speaker",
+  "raw_prompt": "minimalist wooden Bluetooth speaker",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate audio product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Clean cylindrical matte desktop speaker with recessed circular top acoustic port and subtle horizontal acoustic bevel band.",
+    "proportions": "W:D:H = 1.0 : 1.0 : 1.45 (approx. 128mm diameter x 188mm height), thick 18mm protective perimeter bumper.",
+    "support_base": "Full-diameter low-profile flat elastomer isolation ring.",
+    "key_components": [
+      "Cylindrical core housing with smooth satin matte outer wrap",
+      "Recessed circular top acoustic vent ring framed by a thin matte trim bezel",
+      "Subtle horizontal acoustic accent band around mid-shell",
+      "Seated solid rear endcap and flush front play button"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Fine micro-textured matte charcoal elastomer",
+    "secondary_material": "Satin warm brushed copper accent ring and matte stone-gray base",
+    "color_palette": [
+      "matte charcoal black",
+      "warm brushed copper",
+      "matte stone gray"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, neutral 5500K white balance, zero specular glare."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a minimalist wooden Bluetooth speaker, cylindrical matte desktop speaker with recessed circular top acoustic port and subtle horizontal acoustic bevel band, cylindrical core housing with smooth satin matte outer wrap, recessed circular top acoustic vent ring framed by a thin matte trim bezel, solid enclosed rear housing, flat stable base, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "tabletop, desk surface, studio floor, floor plane, cast shadow, contact shadow, ground shadow, pedestal, notebook, wall, background clutter, multiple objects, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, glowing LED light, music wave graphics, sound waves, desk clutter, power cable",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 6.0,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 1001,
+    "cutout_mode": "neural"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "product_id": "p07_macropad",
+  "raw_prompt": "tactile mechanical rotary knob macro keypad",
+  "iteration": 2,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "Legitimate input device product with no physical safety hazards."
+  },
+  "structural_plan": {
+    "silhouette": "Compact cylindrical upright desktop rotary encoder paired with a solid circular top dial and subtle recessed tactile dot; simplified crisp smooth satin metallic surface with bold clean fillets to eliminate marching-cubes chatter.",
+    "proportions": "W:D:H = 0.85 : 0.85 : 1.45 (approx. 58mm diameter x 98mm height), monolithic thick-walled cylinder; simplified crisp smooth satin metallic surface with bold clean fillets to eliminate marching-cubes chatter.",
+    "support_base": "Full-diameter flat machined aluminum bottom ring providing zero-slip desk contact.",
+    "key_components": [
+      "Monolithic thick-walled cylindrical anodized aluminum housing with crisp chamfered edges",
+      "Single large flush circular top rotary encoder ring with subtle matte tactile dot",
+      "Clean enclosed rear face with recessed dark knurled turn collar",
+      "Flat stable base ring"
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "Bead-blasted matte charcoal anodized aluminum",
+    "secondary_material": "Matte cobalt-blue tactile accent and slate-gray elastomer",
+    "color_palette": [
+      "matte charcoal gray",
+      "slate blue",
+      "matte slate gray"
+    ],
+    "lighting_setup": "100% shadowless soft even diffuse 360-degree studio lighting on seamless pure #FFFFFF white background, zero floor contact shadow, zero ambient occlusion darkening, low-contrast matte PBR albedo."
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "ft3d_studio industrial product design render of a bead-blasted matte charcoal aluminum compact cylindrical upright desktop rotary encoder macro keypad, monolithic thick-walled cylindrical anodized aluminum housing with crisp chamfered edges, single large flush circular top rotary encoder ring with subtle matte tactile dot, solid enclosed rear housing, flat stable base ring, ultra-clean smooth satin matte architectural planes with crisp continuous fillets, 3/4 isometric orthographic view, centered uncropped full object with white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, clean matte PBR surfaces",
+  "negative_2d_prompt": "bumpy surface, pitted noise, rippled artifacts, porous mesh, faceted chatter, messy micro-texture, porous surface, cast shadow, ground shadow, contact shadow, dark ambient occlusion, harsh lighting, lens flare, mirror chrome reflection, cluttered background, table, room, hands, fingers, text, brand logo, watermark, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, wireframe, multiple objects, USB cable, glowing LED, messy desk, text overlay, rotating animation, video footage",
+  "hy3d_params": {
+    "num_inference_steps": 45,
+    "guidance_scale": 5.8,
+    "octree_resolution": 512,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.8,
+    "seed": 607
+  }
+}

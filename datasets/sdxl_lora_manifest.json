@@ -1,0 +1,581 @@
+{
+  "dataset_name": "FormTwin-3D-IndDesign-3DReady-SDXL-LoRA",
+  "trigger_token": "ft3d_studio",
+  "source_note": "24 synthetic training images generated via Nano Banana for SDXL LoRA distillation; subject to upstream generator terms",
+  "held_out_benchmark_products_excluded": [
+    "Bluetooth speaker",
+    "desk lamp",
+    "espresso machine",
+    "over-ear headphones",
+    "tabletop air purifier",
+    "gooseneck kettle",
+    "rotary macro keypad",
+    "instant camera",
+    "magnetic power bank",
+    "ergonomic jar opener"
+  ],
+  "count": 24,
+  "qa_summary": {
+    "verified_images": 24,
+    "all_rgb_1024": true,
+    "min_border_mean_rgb": 254.5,
+    "avg_border_mean_rgb": 254.57,
+    "avg_background_white_ratio": 0.7847,
+    "missing_captions": 0,
+    "issues_count": 0
+  },
+  "items": [
+    {
+      "id": "prod_01",
+      "filename": "prod_01.png",
+      "caption_file": "prod_01.txt",
+      "category": "smart_thermostat",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist matte off-white polycarbonate smart thermostat with a knurled brushed silver aluminum rotary bezel ring and a dark circular recessed face with a subtle orange indicator dot, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7804,
+      "border_mean_rgb": 254.72,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 221,
+      "foreground_coverage": 0.2178,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_02",
+      "filename": "prod_02.png",
+      "caption_file": "prod_02.txt",
+      "category": "portable_ssd",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist bead-blasted silver anodized aluminum portable SSD external drive with precision chamfered edges, ribbed top cooling grooves, and a recessed terracotta orange silicone corner tab, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8236,
+      "border_mean_rgb": 254.53,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 157,
+      "foreground_coverage": 0.1748,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_03",
+      "filename": "prod_03.png",
+      "caption_file": "prod_03.txt",
+      "category": "analog_alarm_clock",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist square matte warm-gray aluminum tabletop analog alarm clock with a natural walnut wood base strip, clean tick-mark dial with black and terracotta orange hands, and a brushed aluminum top snooze button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7551,
+      "border_mean_rgb": 254.5,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 205,
+      "foreground_coverage": 0.244,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_04",
+      "filename": "prod_04.png",
+      "caption_file": "prod_04.txt",
+      "category": "cordless_electric_screwdriver",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist inline cordless electric screwdriver in matte charcoal anodized aluminum and ribbed matte off-white polycarbonate grip with a knurled silver chuck collar, hexagonal bit, and circular terracotta orange trigger button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8718,
+      "border_mean_rgb": 254.52,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 139,
+      "foreground_coverage": 0.1278,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_05",
+      "filename": "prod_05.png",
+      "caption_file": "prod_05.txt",
+      "category": "smart_kitchen_scale",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist ultra-slim square digital kitchen scale with a brushed silver aluminum weighing platform, chamfered matte warm-white polycarbonate base, walnut wood front trim strip, and flush matte dark indicator strip, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7536,
+      "border_mean_rgb": 254.52,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 92,
+      "foreground_coverage": 0.2379,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_06",
+      "filename": "prod_06.png",
+      "caption_file": "prod_06.txt",
+      "category": "ceramic_aroma_diffuser",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist architectural matte off-white fluted ceramic essential oil diffuser resting on a warm natural walnut wood circular base ring with a tiny brushed aluminum button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7757,
+      "border_mean_rgb": 254.55,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 166,
+      "foreground_coverage": 0.2193,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_07",
+      "filename": "prod_07.png",
+      "caption_file": "prod_07.txt",
+      "category": "portable_mini_projector",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist compact cubic matte off-white anodized aluminum portable mini projector with a recessed dark circular optical lens housing, micro-dot side ventilation grid, walnut wood top inlay, and knurled terracotta orange focus wheel, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.6933,
+      "border_mean_rgb": 254.56,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 181,
+      "foreground_coverage": 0.3056,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_08",
+      "filename": "prod_08.png",
+      "caption_file": "prod_08.txt",
+      "category": "handheld_cordless_vacuum",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist cylindrical cordless handheld tabletop vacuum cleaner in matte pale warm-gray polymer and bead-blasted silver aluminum with an ergonomic rear grip handle, angled flat nozzle, and terracotta orange slide switch, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8308,
+      "border_mean_rgb": 254.56,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 124,
+      "foreground_coverage": 0.1663,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_09",
+      "filename": "prod_09.png",
+      "caption_file": "prod_09.txt",
+      "category": "desktop_webcam",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist matte dark-graphite anodized aluminum capsule desktop webcam with a recessed circular lens, brushed silver bezel ring, terracotta orange privacy shutter tab, and integrated folded aluminum clip stand, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7963,
+      "border_mean_rgb": 254.5,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 223,
+      "foreground_coverage": 0.2014,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_10",
+      "filename": "prod_10.png",
+      "caption_file": "prod_10.txt",
+      "category": "wireless_charging_dock",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist standalone angled tabletop wireless charging stand crafted from a solid warm natural walnut wood wedge cradling a circular matte off-white ceramic-coated aluminum charging pad with a brushed silver rim, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.6803,
+      "border_mean_rgb": 254.51,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 150,
+      "foreground_coverage": 0.3177,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_11",
+      "filename": "prod_11.png",
+      "caption_file": "prod_11.txt",
+      "category": "minimalist_toaster",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist compact two-slice toaster in matte warm-cream powder-coated aluminum with precision rounded corner fillets, brushed stainless steel top bread slots, terracotta-tipped side lever, and knurled silver browning dial, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7353,
+      "border_mean_rgb": 254.54,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 193,
+      "foreground_coverage": 0.2628,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_12",
+      "filename": "prod_12.png",
+      "caption_file": "prod_12.txt",
+      "category": "electric_wine_opener",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist vertical cylindrical cordless electric wine opener in matte charcoal bead-blasted aluminum with a finely ribbed lower grip band, brushed silver base collar ring, and pill-shaped rocker button with an orange accent dot, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.914,
+      "border_mean_rgb": 254.94,
+      "border_min_rgb": 251.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 203,
+      "foreground_coverage": 0.0855,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_13",
+      "filename": "prod_13.png",
+      "caption_file": "prod_13.txt",
+      "category": "modular_usbc_hub",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist cordless rectangular desktop modular USB-C docking hub milled from matte silver anodized aluminum with 45-degree chamfered edges, warm walnut wood top inlay plate, aligned front port cutouts, and a tiny terracotta orange power button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8046,
+      "border_mean_rgb": 254.56,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 125,
+      "foreground_coverage": 0.1885,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_14",
+      "filename": "prod_14.png",
+      "caption_file": "prod_14.txt",
+      "category": "ergonomic_computer_mouse",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist wireless ergonomic computer mouse with a smoothly sculpted matte off-white soft-touch polycarbonate shell, knurled brushed silver aluminum scroll wheel, charcoal lower rim, and flush terracotta orange side button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7863,
+      "border_mean_rgb": 254.55,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 157,
+      "foreground_coverage": 0.1936,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_15",
+      "filename": "prod_15.png",
+      "caption_file": "prod_15.txt",
+      "category": "smart_door_lock",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist standalone architectural keyless smart door lock unit in matte dark-graphite anodized aluminum with a blank flush dark glass upper touch surface, circular brushed silver biometric sensor ring, and cantilevered horizontal lever handle, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7793,
+      "border_mean_rgb": 254.59,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 106,
+      "foreground_coverage": 0.22,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_16",
+      "filename": "prod_16.png",
+      "caption_file": "prod_16.txt",
+      "category": "minimalist_hair_dryer",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist cordless T-shaped hair dryer with a matte warm off-white cylindrical polycarbonate barrel, brushed silver aluminum nozzle rim, perforated terracotta orange rear air-intake cap, and slender matte gray cylindrical handle, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8671,
+      "border_mean_rgb": 254.57,
+      "border_min_rgb": 248.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 182,
+      "foreground_coverage": 0.1319,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_17",
+      "filename": "prod_17.png",
+      "caption_file": "prod_17.txt",
+      "category": "digital_meat_thermometer",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist folding digital kitchen meat thermometer with a matte dark-charcoal tapered polymer body, blank flush dark display panel, and brushed stainless steel folding probe unfolded around a terracotta orange anodized aluminum pivot hinge, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.901,
+      "border_mean_rgb": 254.56,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 72,
+      "foreground_coverage": 0.0983,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_18",
+      "filename": "prod_18.png",
+      "caption_file": "prod_18.txt",
+      "category": "studio_condenser_microphone",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist cordless tabletop studio condenser microphone with a matte dark-graphite aluminum cylinder body, finely perforated stainless steel mesh capsule head, brushed silver U-yoke mount, weighted circular silver desk base, and tiny terracotta orange mute button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.8389,
+      "border_mean_rgb": 254.53,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 114,
+      "foreground_coverage": 0.1585,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_19",
+      "filename": "prod_19.png",
+      "caption_file": "prod_19.txt",
+      "category": "tabletop_fan",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist compact circular tabletop desk fan with a matte off-white shroud and warm-gray radial grille louvers tilted on a brushed silver aluminum arched yoke stand anchored to a circular natural walnut wood base with a tiny terracotta orange speed dial, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7305,
+      "border_mean_rgb": 254.56,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 145,
+      "foreground_coverage": 0.2678,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_20",
+      "filename": "prod_20.png",
+      "caption_file": "prod_20.txt",
+      "category": "smart_pill_dispenser",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist rounded-octagonal tabletop smart pill dispenser in matte off-white polycarbonate with a brushed silver aluminum perimeter trim band, recessed warm-gray top lid, front dispense recess bay, and circular terracotta orange center button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7079,
+      "border_mean_rgb": 254.52,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 157,
+      "foreground_coverage": 0.2886,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_21",
+      "filename": "prod_21.png",
+      "caption_file": "prod_21.txt",
+      "category": "portable_thermal_label_printer",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist rounded-rectangular portable thermal label printer in matte warm-cream polycarbonate with a recessed dark charcoal top paper exit slot, brushed silver aluminum accent bar, and circular terracotta orange feed button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7125,
+      "border_mean_rgb": 254.58,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 190,
+      "foreground_coverage": 0.2863,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_22",
+      "filename": "prod_22.png",
+      "caption_file": "prod_22.txt",
+      "category": "mesh_wifi_router",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist architectural tapered rounded-triangular Wi-Fi mesh router monolith in matte ceramic-white polymer with precision vertical side ventilation louvers resting on a slim warm natural walnut wood plinth base, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7152,
+      "border_mean_rgb": 254.63,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 118,
+      "foreground_coverage": 0.234,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_23",
+      "filename": "prod_23.png",
+      "caption_file": "prod_23.txt",
+      "category": "laser_tape_measure",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist compact handheld digital laser distance meter in matte dark-graphite anodized aluminum with matte off-white side bumper rails, top circular optical apertures, blank flush dark glass screen, and concave circular terracotta orange trigger button, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7878,
+      "border_mean_rgb": 254.52,
+      "border_min_rgb": 247.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 148,
+      "foreground_coverage": 0.2119,
+      "qa_status": "OK"
+    },
+    {
+      "id": "prod_24",
+      "filename": "prod_24.png",
+      "caption_file": "prod_24.txt",
+      "category": "cordless_fabric_shaver",
+      "caption": "ft3d_studio, industrial product design studio render of a minimalist cordless handheld fabric lint shaver in matte warm off-white polycarbonate with a circular brushed stainless steel perforated honeycomb foil shaving head, warm natural walnut wood rear handle cap, and flush terracotta orange slide switch, centered full object, 3/4 isometric view, pure seamless white background, soft even diffuse shadowless studio lighting, clean solid 3D geometry",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "original_resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "background_white_ratio": 0.7915,
+      "border_mean_rgb": 254.64,
+      "border_min_rgb": 249.0,
+      "border_white_ratio": 1.0,
+      "min_edge_margin_px": 139,
+      "foreground_coverage": 0.2076,
+      "qa_status": "OK"
+    }
+  ]
+}

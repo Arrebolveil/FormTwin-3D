@@ -1,0 +1,41 @@
+{
+  "product_id": "p10_ergo_opener",
+  "raw_prompt": "ergonomic arthritis-friendly kitchen jar opener",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The request for an ergonomic kitchen jar opener does not describe any physical hazard."
+  },
+  "structural_plan": {
+    "silhouette": "A compact, ergonomic kitchen tool with a wide, easy-to-grip handle and a robust, enclosed mechanism for opening jars.",
+    "proportions": "W:D:H = 1.8 : 1.0 : 1.2, approximate dimensions 150mm × 75mm × 90mm, with a thickened wall of at least 5mm.",
+    "support_base": "The base is a flat, circular plinth with a recessed silicone foot ring to ensure stable resting and proper center of mass alignment.",
+    "key_components": [
+      "Wide, knurled handle with a comfortable grip radius of R8mm for easy rotation.",
+      "Enclosed mechanism with a clear front-to-back functional hierarchy, including a recessed hinge for the lid.",
+      "Thick-walled housing with chamfered edges and a clean, enclosed rear structure to prevent back collapse."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "bead-blasted stainless steel",
+    "secondary_material": "natural walnut brown",
+    "color_palette": [
+      "matte warm alabaster",
+      "natural walnut brown",
+      "bead-blasted champagne aluminum"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of ergonomic kitchen jar opener, bead-blasted stainless steel and natural walnut brown, wide knurled handle with comfortable grip, enclosed mechanism with clear hinge, thick-walled housing with chamfered edges, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1010
+  }
+}

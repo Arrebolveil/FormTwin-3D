@@ -1,0 +1,40 @@
+{
+  "product_id": "p06_kettle",
+  "raw_prompt": "ceramic gooseneck electric pour-over kettle",
+  "iteration": 1,
+  "safety_check": {
+    "allowed": true,
+    "risk_category": "safe",
+    "reason": "The requested product is a ceramic gooseneck kettle, which is a safe consumer electronic item."
+  },
+  "structural_plan": {
+    "silhouette": "A sleek, modern ceramic gooseneck kettle with a tapered cylindrical body and a spout that curves gracefully from the neck.",
+    "proportions": "W:D:H = 1.6 : 1.0 : 1.1, approximate dimensions 200mm × 120mm × 130mm, with a thick-walled ceramic body (min. wall thickness 5mm) and chamfered edges (R5mm).",
+    "support_base": "A flat, circular ceramic base with a recessed silicone foot ring to ensure stable resting and proper center-of-mass alignment.",
+    "key_components": [
+      "The ceramic body with a smooth, matte finish and a subtle curve to the gooseneck spout for easy pouring.",
+      "A recessed handle on the opposite side of the spout for comfortable gripping, with a textured surface for a secure hold.",
+      "An enclosed rear housing with a flush recessed power port to prevent any exposed electrical components."
+    ]
+  },
+  "cmf_and_lighting_plan": {
+    "primary_material": "matte ceramic",
+    "secondary_material": "polished stainless steel",
+    "color_palette": [
+      "matte warm alabaster",
+      "natural walnut brown"
+    ],
+    "lighting_setup": "360-degree soft even diffuse studio lighting, seamless pure white #FFFFFF background, zero cast ground shadow, zero harsh specular hotspot, neutral white balance (5500K)"
+  },
+  "removed_poison_tokens": [],
+  "final_2d_prompt": "industrial product design render of ceramic gooseneck kettle, matte warm alabaster and natural walnut brown, smooth matte ceramic body with subtle curve to gooseneck spout, recessed handle on opposite side, enclosed rear housing with flush recessed power port, 3/4 isometric orthographic product view, centered uncropped full object with generous white margin, pure seamless solid white background, soft even diffuse shadowless studio lighting, crisp solid geometry, clean matte PBR surfaces",
+  "negative_2d_prompt": "cast shadow, floor shadow, dark ambient occlusion, harsh lighting, lens flare, glossy mirror reflection, cluttered background, table, room, hands, fingers, text, watermark, logo, cropped, cut off, floating parts, detached cables, smoke, steam, water splash, shallow depth of field, bokeh, blurry, low quality, multiple objects, wireframe, sketch lines, coffee liquid, pouring stream",
+  "hy3d_params": {
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "octree_resolution": 384,
+    "enable_pbr_paint": true,
+    "lora_scale": 0.0,
+    "seed": 1006
+  }
+}
